@@ -201,11 +201,10 @@ export function initCursors({ reduced }, override) {
       variant?.destroy()
       variant = BUILDERS[id]()
       api.current = id
-      try { localStorage.setItem('fmk-cursor', id) } catch {}
     }
   }
 
-  const initial = override || (() => { try { return localStorage.getItem('fmk-cursor') } catch { return null } })() || 'ring'
+  const initial = override || 'ring'
   api.setCursor(initial)
   rafId = requestAnimationFrame(loop)
   return api

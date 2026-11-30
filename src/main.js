@@ -82,32 +82,20 @@ async function boot() {
       bg = null
     }
   }
-  const bgChoice = params.get('bg') || (() => { try { return localStorage.getItem('fmk-bg') } catch { return null } })() || 'particles'
+  const bgChoice = params.get('bg') || 'particles'
   await mountBg(bgChoice)
 
   const { scrollTo, lenis } = initScroll({ scene: bgProxy, reduced: caps.reduced, chapters: content.chapters })
   bindLenis(lenis)
   initNavDots()
   initReveals(caps)
-  const cursors = initCursors(caps, params.get('cursor'))
+  initCursors(caps, params.get('cursor'))
   initDemos()
 
   const { openChat } = initChat({ content, config: await loadConfig(), scene: bgProxy, gsap })
   const { toggleLens } = initLens()
   initCmdk({ scrollTo, openChat, toggleLens })
   initEggs({ scene: bgProxy })
-
-  // the style lab — live auditioning of backgrounds + cursors.
-  // Currently shipped ON for style voting; will be stripped for the final cut. ?nolab hides it.
-  if (!instant && !params.has('nolab')) {
-    const { initPicker } = await import('./ui/picker.js')
-    initPicker({
-      currentBg: bgChoice,
-      currentCursor: cursors.current,
-      onBg: (id) => { try { localStorage.setItem('fmk-bg', id) } catch {}; mountBg(id) },
-      onCursor: (id) => cursors.setCursor(id)
-    })
-  }
 
   // wait briefly for display fonts so the hero doesn't swap mid-entrance
   if (!instant) await Promise.race([document.fonts?.ready ?? Promise.resolve(), new Promise((r) => setTimeout(r, 1400))])
