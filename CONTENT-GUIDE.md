@@ -1,41 +1,42 @@
-# Content guide — swapping demo content for the real person
+# Content guide
 
-Every fact on this site is **fabricated demo content** built around the persona "Fatima Mohsin Khan" (LUMS CS '26). This file lists exactly what to replace and where. Nothing else in the codebase hardcodes personal facts.
-
-## The three content files
+Every word on the site comes from three files. Nothing else in the code holds facts about the person.
 
 | File | Drives | Format |
 |------|--------|--------|
-| `src/content/site-content.json` | every word on the site + résumé page | JSON |
-| `public/persona/knowledge.md` | what the AI twin knows and admits to | Markdown |
-| `public/persona/faq.json` | offline-mode canned answers | JSON |
+| `src/content/site-content.json` | the site and the résumé page | JSON |
+| `public/persona/knowledge.md` | what the chat knows and what it admits it does not | Markdown |
+| `public/persona/faq.json` | the offline answers | JSON |
 
-Keep the three consistent — same companies, same metrics, same dates. The AI twin only ever speaks from `knowledge.md`.
+Keep the three consistent: the same projects, the same numbers and the same limits. The chat only speaks from `knowledge.md`.
 
-## Fabricated inventory (all must be replaced)
+## What the facts rest on
 
-- **Name**: Fatima Mohsin Khan (also: monogram "za." in `index.html` nav + loader, favicon `public/favicon.svg`, `<title>`/meta in `index.html` and `resume.html`)
-- **Employers**: "Lumen Loop" (SWE internship, Summer 2024) and "Notch Studio" (design internship, Summer 2025) — fictional companies
-- **Projects**: Rasta, Alfaaz, Marrow, Sahulat — fictional, with fictional metrics (80 students, 72% agreement, 25+ components, 210 users / 340 sessions / 4.6★)
-- **Awards**: Dean's Honor List (Fall 2023, Spring 2025), "Indus Valley Hackathon" win — fictional
-- **Roles**: Design Lead of "LUMS Design Collective", Data Structures TA — fictional
-- **Contact**: `hello@fatimamohsin.dev`, `github.com/fatimamohsin`, `linkedin.com/in/fatimamohsin` — placeholders (links are `#` in the contact section; also update the plain-text contact line in `src/resume.js` and the `cmdk.js` "Copy email" command)
-- **Fun facts / values / timeline entries** — all invented
-- **Real things kept on purpose**: LUMS, the degree (BS CS 2022–2026), Lahore, the SWE/design/product positioning
+Every project card states only what the project's own README and reports show, including which data is real and which was generated. The education, society roles and school facts come from the original résumé. Where the résumé gives a figure that has no file behind it (the 40% Instagram engagement and the three times the interactions), the chat notes say it is her own figure.
+
+## Contact details
+
+The email, the LinkedIn address and the phone number are in `site-content.json` (`contact`), in `index.html` (the no-script message) and in the chat files (`src/chat/faq.js`, `src/chat/persona.js`, `src/chat/chat.js`) and `src/ui/cmdk.js` (the copy-email command). Change all of them together.
+
+No GitHub account and no personal website are linked yet. When project links exist, they are added to the project cards and the contact section next to the links that are already there, and nothing existing is removed.
 
 ## The photo
 
-`#offscreen` has a styled empty portrait frame ("photo · coming soon"). To add a real photo: drop `public/portrait.jpg` and in `src/dom.js` replace the `.portrait-frame` inner span with `<img src="${import.meta.env.BASE_URL}portrait.jpg" alt="…" style="width:100%;height:100%;object-fit:cover">`. Project-card art slots (`.pc-art`) work the same way if real screenshots become available.
+`#offscreen` has a styled empty portrait frame labeled "photo · coming soon". To add a photo, put `public/portrait.jpg` in place and in `src/dom.js` replace the `.portrait-frame` inner spans with an `<img src="${import.meta.env.BASE_URL}portrait.jpg" alt="…" style="width:100%;height:100%;object-fit:cover">`. The project cards show decorative gradient panels, not screenshots.
 
-## The AI twin's honesty anchors
+## The share card
 
-When updating `knowledge.md`, preserve the two sections that make the twin honest:
+`public/og.jpg` is the image that link previews show. It is a picture of the hero, so it has to be regenerated whenever the hero text changes.
 
-1. **"Things I have NOT done"** — explicit non-experiences. This is what stops the model from bluffing.
-2. **"Transferable bridges"** — for each common gap, the closest real evidence + honest ramp-up note.
+## The chat's honesty anchors
 
-Update both to match the real person. If she *has* done something listed there, move it out.
+Keep two sections in `knowledge.md`:
+
+1. **Things I have NOT done:** each one is a limit the project reports state, or an absence the notes say plainly.
+2. **Transferable bridges:** for each gap, the closest real evidence.
+
+If a listed gap is closed, move it out of the list.
 
 ## After editing
 
-Commit to `main` — GitHub Actions rebuilds and redeploys automatically (~90s). `knowledge.md`, `faq.json`, and `config.json` are fetched at runtime, so those changes need no code edits at all.
+Commit to `main`. GitHub Actions rebuilds and redeploys the site in about 90 seconds. `knowledge.md`, `faq.json` and `config.json` are fetched at runtime, so changing only those needs no code edit.

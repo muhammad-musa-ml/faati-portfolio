@@ -4,10 +4,10 @@ import { softLock, softUnlock } from './scroll-lock.js'
 
 const REGISTRY = [
   { key: 'hero-type', name: 'Visual hierarchy', note: 'The name is set ~9× body size in a high-contrast serif. Your eye lands there first, every time — hierarchy decided in your first 50ms.' },
-  { key: 'greeting', name: 'Peak–end & priming', note: 'A rotating greeting (including السلام علیکم — home) primes warmth before a single credential appears. People remember how a thing felt first.' },
+  { key: 'greeting', name: 'Peak–end & priming', note: 'The greeting rotates between English and Urdu. A friendly first word primes warmth before a single credential appears. People remember how a thing felt first.' },
   { key: 'scroll-cue', name: 'Perceived affordance', note: 'A dripping line signals "there is more below" without a word of instruction. Affordances beat instructions.' },
-  { key: 'timeline', name: 'Serial-position effect', note: 'The story is chronological and ends on the strongest beat (graduation + a live product) — endings are remembered best.' },
-  { key: 'project-stack', name: 'Chunking (Miller\'s law)', note: 'Four projects, never more on screen than one card of information at a time. Working memory holds ~4 chunks comfortably; this never exceeds it.' },
+  { key: 'timeline', name: 'Serial-position effect', note: 'The story is chronological and ends on graduation and the ten projects built after it. Endings are remembered best.' },
+  { key: 'project-stack', name: 'Chunking (Miller\'s law)', note: 'Thirteen projects, but only one card of information on screen at a time. Working memory holds about four chunks comfortably, and each card is kept near that.' },
   { key: 'demos', name: 'Testing effect', note: 'You just *experienced* three principles instead of reading them. Doing beats telling for retention — that\'s the point of this whole section.' },
   { key: 'honest-note', name: 'Pratfall effect', note: 'Admitting uneven depth makes the rest of the claims more believable, not less. Small confessed flaws raise credibility.' },
   { key: 'portrait', name: 'Honest placeholders', note: 'No fake stock face. An empty frame labeled honestly beats a pretend photo — trust compounds in small moments.' },

@@ -68,7 +68,7 @@ function vonRestorffDemo(stage, result) {
       const hit = chip.dataset.odd === '1'
       result.textContent = hit
         ? 'The odd one out — like almost everyone. One deliberate anomaly is a memory anchor; I use exactly one per screen.'
-        : 'Contrarian! Most eyes jump to the highlighted chip. Either way: distinctiveness drives recall, so I spend it carefully.'
+        : 'Contrarian! Most eyes jump to the highlighted chip. Either way: distinctiveness drives recall, which is why only one item on a screen should stand out.'
       stage.innerHTML = `<button type="button" class="demo-start">Run it again</button>`
       stage.querySelector('.demo-start').addEventListener('click', run)
     }))

@@ -135,30 +135,32 @@
   display: grid; place-items: center;
 }
 .pc-art .art-mark { font-family: var(--font-display); font-style: italic; font-size: 6rem; color: rgba(242, 239, 233, 0.85); mix-blend-mode: overlay; }
-.pc-art .art-note {
-  position: absolute; bottom: 0.8rem; left: 50%; translate: -50% 0; white-space: nowrap;
-  font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase;
-  color: rgba(242, 239, 233, 0.7); background: rgba(5, 4, 12, 0.55); padding: 0.35rem 0.8rem; border-radius: 999px;
-  backdrop-filter: blur(6px);
-}
-/* generative-ish art per project */
-.art-rasta { background:
+/* decorative gradient panels, cycled across the project cards (no screenshots are shown) */
+.art-1 { background:
   repeating-conic-gradient(from 12deg at 30% 62%, rgba(94, 234, 212, 0.16) 0 8deg, transparent 8deg 24deg),
   radial-gradient(80% 90% at 70% 20%, #14554e 0%, transparent 60%),
   linear-gradient(150deg, #0a2a33, #071219); }
-.art-alfaaz { background:
+.art-2 { background:
   repeating-linear-gradient(0deg, transparent 0 26px, rgba(192, 132, 252, 0.12) 26px 27px),
   radial-gradient(90% 80% at 24% 22%, #3d1a66 0%, transparent 62%),
   linear-gradient(160deg, #241040, #0d0718); }
-.art-marrow { background:
+.art-3 { background:
   repeating-linear-gradient(90deg, transparent 0 34px, rgba(125, 211, 252, 0.1) 34px 35px),
   repeating-linear-gradient(0deg, transparent 0 34px, rgba(125, 211, 252, 0.1) 34px 35px),
   radial-gradient(80% 80% at 74% 76%, #143a54 0%, transparent 62%),
   linear-gradient(160deg, #0e2236, #060d16); }
-.art-sahulat { background:
+.art-4 { background:
   radial-gradient(60% 70% at 70% 30%, rgba(255, 158, 125, 0.35) 0%, transparent 60%),
   radial-gradient(70% 70% at 24% 78%, #55203f 0%, transparent 65%),
   linear-gradient(160deg, #31122c, #0d0714); }
+.art-5 { background:
+  repeating-linear-gradient(45deg, transparent 0 30px, rgba(251, 191, 36, 0.09) 30px 31px),
+  radial-gradient(80% 80% at 28% 70%, #4a3512 0%, transparent 62%),
+  linear-gradient(160deg, #2a1e0b, #0e0a04); }
+.art-6 { background:
+  repeating-radial-gradient(circle at 78% 24%, rgba(167, 243, 208, 0.1) 0 2px, transparent 2px 26px),
+  radial-gradient(75% 85% at 22% 24%, #123f35 0%, transparent 64%),
+  linear-gradient(160deg, #0b2a25, #05110f); }
 
 /* ——— 03 · the lens (philosophy + demos) ——————— */
 

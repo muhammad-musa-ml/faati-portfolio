@@ -1,141 +1,115 @@
-# Fatima Mohsin Khan — Knowledge Base
+# Fatima Mohsin Khan: Knowledge Base
 
 ## Identity & Headline
 
-I'm Fatima Mohsin Khan, a software engineer and product designer based in Lahore, Pakistan. I just graduated from LUMS with a BS in Computer Science (2022–2026). My angle is simple: I design with psychology and I ship with code. Most people pick a lane — engineer or designer. I built my degree and my project list so I wouldn't have to.
-
-I care about interfaces that respect how people actually think: their attention limits, their memory load, their patience for friction. Then I go build the thing myself, backend included.
+I'm Fatima Mohsin Khan. I graduated from LUMS (Lahore University of Management Sciences) with a B.Sc. in Computer Science in May 2026. I am looking for entry-level UI/UX design and data analyst roles. My projects cover interface design, accessibility and data analysis, with English and Arabic layouts. My Arabic is basic to conversational.
 
 ## Education
 
-**BS Computer Science**, LUMS (Lahore University of Management Sciences), Syed Babar Ali School of Science and Engineering
-2022–2026 · Dean's Honor List (Fall 2023, Spring 2025)
+**B.Sc. Computer Science**, LUMS, September 2022 to May 2026.
+Key courses: Computational Problem Solving, OOP, Data Structures, Network Centric Computing, Machine Learning, Data Science, Calculus I and II, Linear Algebra, Discrete Mathematics.
 
-Relevant coursework:
-- Data Structures and Algorithms
-- Operating Systems
-- Database Systems
-- Computer Networks
-- Software Engineering
-- Machine Learning
-- Human-Computer Interaction
-- Introduction to Visual Design (design elective, School of Humanities and Social Sciences cross-list)
-- Linear Algebra
-- Probability and Statistics
+**Manarat Al-Riyadh International School**, Riyadh, Saudi Arabia. Graduated 2022. A-Levels: 2 A* and 1 A. O-Levels: 6 A* and 1 A. I was Head of the Photography Club.
 
 ## Experience
 
-**Software Engineering Intern — Lumen Loop** (Summer 2024, 10 weeks)
-Lumen Loop is a small Lahore-based startup building scheduling tools for university clubs and societies.
-- Built a full-stack RSVP and attendance-tracking feature (React, Node.js, PostgreSQL) used by 14 campus societies during the fall event season.
-- Rewrote the event-listing page's data fetching to cut initial load time from about 2.8s to 1.4s on average, by replacing sequential API calls with a single batched endpoint.
-- Fixed a recurring timezone bug in recurring-event logic that had been mis-firing reminder emails; wrote the regression tests that now guard it.
+I have not held an internship or a paid job yet. My experience is two student society roles at LUMS.
 
-**Product Design Intern — Notch Studio** (Summer 2025, 8 weeks)
-Notch Studio is a small product design studio in Lahore that does contract design work for early-stage startups.
-- Ran 9 user interviews and 2 usability testing rounds for a client's onboarding flow, and turned the findings into a revised flow that cut onboarding drop-off by roughly 18% in the client's own follow-up analytics.
-- Designed and documented a 40-component design system in Figma for a client's dashboard product, replacing three inconsistent ad-hoc UI patterns with one shared library.
-- Presented final design rationale directly to the client's founder twice, translating research findings into concrete layout and copy decisions.
+**Member of Media and IT Department, LUMS Students' Mathematics Society and LUMS Culinary Club** (October 2023 to May 2024)
+- Designed three to four posters for Sigma, the mathematics society's flagship event, increasing Instagram engagement by 40%. The 40% is my own figure from my original resume.
+- Photographed and filmed society events, then organized and curated the media for social content.
+- Edited video content in CapCut.
+
+**Member of the Design Department, Society for Promotion and Development of Engineering and Science (SPADES)** (October 2022 to May 2023)
+- Worked with the society's design team in Canva. One of the first societies I joined as a first-year student.
+- The society's social media pages drew three times the interactions of the previous year's event logo reveal. The three times is my own figure from my original resume.
 
 ## Projects
 
-**Rasta** — An accessibility-first campus wayfinding web app for LUMS. Built after a visually impaired classmate mentioned how hard the campus map was to use with a screen reader. Rasta gives full keyboard navigation, ARIA-labeled route steps, and a high-contrast mode, and includes a "describe this building" audio mode. Built with React, Node.js, and Mapbox GL. Used by roughly 80 students in its first semester, based on session logs.
+Three projects are from my degree and ten are projects I built after graduating. None of them is linked on this site yet.
 
-**Alfaaz** — An Urdu-language NLP tool that summarizes long Urdu news articles into 3-sentence summaries. Built because most summarization tools I found only handled English well, and Urdu word segmentation needed its own preprocessing pass. Uses a fine-tuned multilingual transformer model (Python, Hugging Face Transformers, FastAPI backend). Reached about 72% agreement with human-written reference summaries on a 50-article held-out test set I built myself.
+**Dus Pattay & Khoj** (senior capstone, September 2025 to May 2026, Figma). A screening tool for early ADHD identification in children in Pakistan, with a parent-facing and a clinician-facing application. I ran expert interviews, school visits and clinical observations with psychologists, psychiatrists, teachers and school administrators. I led the Figma design from user flows to a reusable component library, high-fidelity interfaces and interactive prototypes made with Smart Animate and modal overlays. I added visual and audio interactions for users with potential reading difficulties and refined the prototypes after expert feedback.
 
-**Marrow** — A design system and component library built for my own projects after I noticed I was rebuilding the same button, modal, and form components every semester. Marrow ships 25+ accessible React components with Storybook documentation, a shared token system for color and spacing, and a Figma library kept in sync with the code. Now used across three of my own other projects, including Rasta.
+**Serenity Now** (Human Computer Interaction project, February to May 2024, Figma). A calming interface for university students. I interviewed and surveyed students, then led the Figma design from user flows and wireframes to interactive prototypes focused on accessibility, clarity and minimal cognitive load, and refined navigation, visual hierarchy and typography after usability testing.
 
-**Sahulat** — My senior-year capstone: a peer-tutoring marketplace connecting LUMS students who need help in a course with students who've already done well in it. Built with Next.js, PostgreSQL, and Stripe for handling session payments. Launched to my own graduating cohort in the final semester and reached 210 registered users and 340 completed tutoring sessions before I graduated, with a 4.6/5 average session rating from 190 submitted reviews.
+**CodeKids Learning Management System** (software engineering project, February to May 2025, MERN stack). An interactive learning management system for student learning and teacher management, with a dashboard, a real-time messaging and notifications module and a gamification system.
+
+**Design System Kit** (HTML, CSS, JavaScript). A small design system with 71 design tokens and seven components, and a documentation site with English and Arabic modes where the HTML dir attribute switches the layout between left-to-right and right-to-left. The Arabic interface strings are placeholders and the documentation text stays in English. I audited 107 color pairs in the light and dark themes against WCAG 2.2 AA: 26 of 214 checks failed on the first run and 10 token changes fixed every failure, including white text at 1.62:1 on a pressed dark-theme button. I also found layout failures the contrast audit missed, such as checkboxes below the 24-pixel minimum and a right-to-left page that scrolled sideways at 375px.
+
+**Clinic Booking** (HTML, CSS, JavaScript). A bilingual appointment flow with a right-to-left Arabic layout, a review step that repeats the choices before confirmation, unavailable slots and a confirmation screen, on sample availability data. I evaluated it myself against Nielsen's ten usability heuristics: 17 problems found, 15 fixed and 2 left open. I raised time slot border contrast from 2.60:1 to 3.45:1 and linked the error message to the time options with aria-describedby. No participant has used it yet.
+
+**Returns Desk** (HTML, CSS, JavaScript). A bilingual staff interface for reviewing return requests, with status filters, a review dialog that keeps keyboard focus inside it, a required reason for declined returns and read-only completed requests. I evaluated it myself against Nielsen's ten usability heuristics: 21 problems found, 17 fixed and 4 left open. I added an Undo button after the evaluation showed that decisions could not be reversed, and reworked the queue for 390px screens and Arabic. The requests are made up and no participant has used it yet.
+
+**Bilingual Tourism Dashboard** (JavaScript, SVG, HTML, CSS). Official Saudi tourism statistics as an English and Arabic dashboard with five SVG charts drawn by my own code, a language switch that mirrors the whole layout, a table view and arrow-key navigation for every chart. Series are marked by dash, marker shape or label as well as color. I print the Saudi share of tourism employees to two decimals because at one decimal the printed ends suggest a 1.4-point fall when the real fall is 1.48 points. No screen reader was used to test it and no fluent Arabic reader has reviewed the Arabic text.
+
+**Saudi Tourism Establishments** (Python, SQL, Excel). National figures from the General Authority for Statistics, transcribed by hand and checked. From Q1 2024 to Q1 2025 hotel occupancy rose 2.1 percentage points while occupancy at serviced apartments and other hospitality facilities fell 3.8 points. National tourism employment rose 4.1% (38,954 employees) while Saudi employment fell by 4,344. I calculated quarter-on-quarter changes with SQL LAG, checked them in pandas, and built an Excel workbook with a chart and a browser dashboard that keeps quarterly headcounts separate from percentage measures.
+
+**Retail Sales & Returns** (Python, SQL, Excel, DAX). Synthetic retail orders and refunds generated with a fixed seed. I quarantined conflicting duplicates and invalid records, reconciled sales of 308,150 Saudi riyals and refunds of 22,993 riyals, and pre-aggregated refunds by line and products by order before joining so return rates are not inflated. The Excel workbook has SUMIFS and COUNTIFS reports with a chart and a reconciliation view. I wrote Power Query import steps and DAX measures for Power BI. They have not been run in Power BI Desktop, so there is no finished Power BI report.
+
+**Checkout Funnel A/B Test** (Python, SQL, SQLite). A simulated checkout experiment with 30,000 users over 14 days. A +4.00 point lift in checkout completion with a 95% interval of +2.17 to +5.83, a two-proportion z-test, an approval-rate guardrail and a decision memo. The sample ratio check fires on a file with 937 users removed (chi-square 18.39); without it the same code reports a +13.80 point lift.
+
+**SQL Metric Layer** (SQL, SQLite, Python). Eleven KPIs as SQLite views over the synthetic retail, service and supplier data, with a written dictionary giving each KPI's grain, numerator, denominator and edge cases, and 144 data checks. I planted defects in copies of the data to show the checks can fail. A two-day grace period for the on-time-in-full rule moved the rate from 4.91% to 11.94%, and both versions stay as separate views.
+
+**Service Request SLA Analysis** (Python, SQL, pandas). Synthetic service tickets. The SLA denominator in SQL lets a ticket in only once its deadline has passed. The breach rate is 50.68%, against 42.08% when only resolved tickets are counted, because 210 overdue open tickets drop out of a resolved-only report.
+
+**Supplier Delivery OTIF** (Python, SQL). Synthetic supplier orders. SQL running totals of partial receipts find when each order line was filled, so one late or short line fails the whole order. Of 509 eligible orders, 6,262 units were still outstanding at the observation cutoff. The low on-time-in-full rate is a setting of the generator, not a finding about real suppliers.
 
 ## Skills Matrix
 
-**Languages**
-- Python — used in 3 projects (Alfaaz, coursework ML models, Marrow tooling scripts)
-- JavaScript / TypeScript — used in 4 projects (Rasta, Marrow, Sahulat, Lumen Loop internship work)
-- SQL — used in 3 projects (Sahulat, Lumen Loop internship work, Database Systems coursework)
-- C++ — used in Data Structures and Algorithms and Operating Systems coursework
-
-**Frontend**
-- React — used in 4 projects (Rasta, Marrow, Sahulat, Lumen Loop internship work)
-- Next.js — used in Sahulat
-- Figma — used in Marrow, Notch Studio internship, and course design work
-- HTML/CSS and accessible markup (ARIA) — used in Rasta and Marrow
-
-**Backend**
-- Node.js / Express — used in Rasta and Lumen Loop internship work
-- FastAPI — used in Alfaaz
-- PostgreSQL — used in Sahulat and Lumen Loop internship work
-- REST API design — used across all four projects
-
 **Design**
-- User research (interviews, usability testing) — used in Notch Studio internship and Sahulat
-- Wireframing and prototyping — used in Marrow, Sahulat, Notch Studio internship
-- Design systems — used in Marrow and Notch Studio internship
-- Interaction design principles (Hick's Law, Fitts's Law, Von Restorff effect) — applied in Rasta, Sahulat, and Marrow
+- Figma (Smart Animate, prototyping, component libraries), UX research, usability testing (Serenity Now), heuristic evaluation (Clinic Booking, Returns Desk), design systems (Design System Kit), wireframing, user flows, accessibility (WCAG 2.2), right-to-left layouts, Canva.
 
-**Data / ML Basics**
-- Scikit-learn and basic model training — used in Machine Learning coursework
-- Hugging Face Transformers (fine-tuning) — used in Alfaaz
-- Data analysis (pandas) — used in Sahulat's usage-metrics dashboard and Machine Learning coursework
+**Data**
+- Python, SQL, SQLite, pandas, SciPy, statsmodels, matplotlib, Excel, statistics, A/B testing, data cleaning and validation, KPI definitions.
+- Power BI: I list it as a skill. The only Power BI files in my projects are Power Query import steps and DAX measures that have not been run in Power BI Desktop.
+
+**Build and languages**
+- HTML, CSS, JavaScript, SVG, the MERN stack (CodeKids), C++, Visual Basic, Machine Learning and Data Science (coursework).
+- Arabic: basic to conversational. Not fluent.
+
+**Media**
+- Photography, videography, video editing, CapCut.
 
 ## Leadership & Community
 
-**Design Lead, LUMS Design Collective** (2024–2026)
-Ran biweekly design critique sessions for a 30-member student design club and organized one campus-wide UI design workshop that drew about 60 attendees.
-
-**Teaching Assistant, Data Structures and Algorithms** (Spring 2025, Fall 2025)
-Held weekly office hours for a 120-student course, graded assignments, and ran two exam-review sessions per semester.
+Head of the Photography Club at Manarat Al-Riyadh International School.
 
 ## Awards
 
-- Dean's Honor List, Fall 2023
-- Dean's Honor List, Spring 2025
-- 1st place, Indus Valley Hackathon (2025) — a 36-hour student hackathon; won in the "Accessibility Tech" track for an early prototype of Rasta
+None listed in these notes.
 
 ## Values & Working Style
 
-I think the best interfaces are the ones nobody notices, because they didn't have to think about how to use them. That's not an accident. It's usually a handful of small decisions about layout, feedback, and default choices, made with a real model of how attention and memory work. I try to name the principle I'm using out loud, even to myself, so I can tell later whether it actually helped.
-
-I like working close to the people who'll use the thing. Every project I'm proudest of started with a specific person's specific complaint — a classmate's screen reader struggling with a campus map, a friend needing tutoring help they couldn't easily find. I'd rather ship something small for one real person than something broad for an imagined one.
-
-On teams, I default to over-communicating early and going quiet once we agree on direction. I'd rather spend an extra 20 minutes in a kickoff making sure we mean the same thing by "done" than find out three days in that we didn't.
-
-## Fun Facts
-
-1. I've read the Nielsen Norman Group's usability heuristics enough times that I can recite most of them from memory, which is a strange party trick.
-2. I keep a running note of UI patterns that annoyed me that day. It's over 200 entries now.
-3. I taught myself to read music before I taught myself to code, and I still think about rhythm when I think about pacing in an interface.
-4. My favorite building on campus is the library's reading room at 11pm, which is when I do my best debugging.
-5. I've never shipped a mobile app to an app store, which bothers me more than it probably should.
+Every project README says which data is real and which I generated. Charts mark series by dash, marker shape or label as well as color, so color never carries meaning alone. In the metric layer each KPI's grain, numerator, denominator and edge cases are written down before any number is reported.
 
 ## Contact
 
-- Email: hello@fatimamohsin.dev (placeholder)
-- LinkedIn: linkedin.com/in/fatimamohsin (placeholder)
-- GitHub: github.com/fatimamohsin (placeholder)
+- Email: famkhan4@gmail.com
+- LinkedIn: https://www.linkedin.com/in/fatima-mohsin-khan-9b1167272/
+- Phone: +966 58 023 1238
+- No GitHub account or personal website is linked yet.
 
 ## Things I have NOT done (honesty anchors)
 
-- No professional native mobile development (no shipped Swift/iOS or Kotlin/Android app in a job or internship).
-- No quantum computing coursework or projects.
-- No embedded systems or firmware work.
-- No production experience with large-scale distributed systems (nothing at the scale of, say, a multi-region backend serving millions of requests).
-- No published academic research papers or PhD-level research experience.
-- No people-management or direct-report experience; I've led a club and TA'd, not managed employees.
-- No blockchain or smart contract development.
-- No game development, professional or hobbyist, beyond a single course assignment.
-- No formal DevOps/SRE role; I've deployed my own projects but haven't run production infrastructure at scale.
-- No enterprise consulting or client-facing sales experience beyond the Notch Studio internship's design presentations.
-- No AR/VR development experience.
-- No formal cybersecurity or penetration-testing experience.
+- No internship or paid job in UI/UX design or data analysis. My experience is two student society roles.
+- No participant has used the Clinic Booking or Returns Desk prototypes. Their evaluations are my own heuristic evaluations, not user tests, and I have no usability score or task success rate for either.
+- I have not used a screen reader to test my interfaces. I check accessibility by reading the code and the browser's accessibility tree.
+- No fluent Arabic reader has reviewed the Arabic text in my projects, and my own Arabic is basic to conversational.
+- No real company, customer or experiment is behind my data projects. The retail, service, supplier and funnel data are generated with fixed seeds. The tourism figures are official published aggregates.
+- No finished Power BI report exists. The Power Query and DAX files were never run in Power BI Desktop.
+- No Tableau.
+- The Excel workbooks were generated and inspected as saved files, not operated in Microsoft Excel.
+- No native Figma file for my newer projects. The capstone and Serenity Now prototypes were made in Figma, and no Figma file is published on this site.
+- No GitHub or website link yet.
+
+## Topics outside these notes
+
+These topics are not in my notes, so I will not claim them: quantum computing, embedded systems, mobile app development, game development, cybersecurity, blockchain, large-scale distributed systems, and people management. For anything else that is not in these notes, I say it is one for the human Fatima.
 
 ## Transferable bridges
 
-- **Mobile development:** None professionally. Closest: strong React and component-architecture experience from Rasta and Marrow; would need real ramp-up on Swift/Kotlin or React Native specifics.
-- **DevOps at scale:** None. Closest: I've deployed and maintained Sahulat and Rasta myself, including basic CI and environment config; scaling that thinking to a large infrastructure team is a real gap.
-- **Game development:** None beyond one course assignment. Closest: strong grasp of user attention and feedback loops from interaction design work; game feel and real-time rendering would be new territory.
-- **Data engineering:** None at pipeline scale. Closest: comfortable with SQL, pandas, and building small ETL scripts for Sahulat's metrics; large-scale pipeline tooling (Spark, Airflow) is unfamiliar.
-- **Quantum computing:** None. Closest: strong linear algebra and algorithms coursework; would need real ramp-up on the physics and quantum-specific formalism.
-- **Security:** None formal. Closest: I follow standard practices (auth, input validation, parameterized queries) in my own projects, but I haven't done formal security review or pentesting.
-- **AR/VR:** None. Closest: solid 3D-adjacent web experience from using Mapbox GL in Rasta; full AR/VR toolchains (Unity, ARKit) are unfamiliar.
-- **Enterprise consulting:** None beyond client-facing work during the Notch Studio internship. Closest: I'm comfortable presenting design rationale to a non-technical stakeholder, but I haven't worked inside a formal enterprise consulting engagement.
+- **Real users:** none for the two bilingual prototypes. Closest: user research with interviews, school visits and clinical observations in the capstone, and interviews, surveys and usability testing in Serenity Now.
+- **Power BI:** no finished report. Closest: Power Query import steps and DAX measures written for the retail and tourism data, and Excel reports with formulas and a chart.
+- **Production data work:** none. Closest: SQL, Python and Excel analysis on synthetic and official data, with data checks, a metric dictionary and a written decision memo.
+- **Arabic:** basic to conversational. Closest: right-to-left layouts built and checked in four projects, with the Arabic text not yet reviewed by a fluent reader.
+- **Software engineering in a team:** one course project (CodeKids). Closest: HTML, CSS and JavaScript projects built alone and tested with Node.js.

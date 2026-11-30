@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Portfolio of Fatima Mohsin Khan — software engineer & product designer. Built from scratch with three.js + GSAP.",
+  "description": "Portfolio site of Fatima Mohsin Khan, UI/UX designer and data analyst. Vite, three.js and GSAP.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

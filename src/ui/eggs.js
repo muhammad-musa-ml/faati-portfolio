@@ -8,8 +8,8 @@ export function initEggs({ scene }) {
   // console note for the dev-tools crowd
   console.log(
     '%cfatima.mohsin %c— hi, fellow inspector 👋\n' +
-    'This site is hand-built: three.js particles, GSAP scroll choreography, zero templates.\n' +
-    'Demo content is honestly labeled; the AI twin is honestly grounded.\n' +
+    'This site uses three.js particles and GSAP scroll choreography, with no templates.\n' +
+    'The AI twin answers only from its notes.\n' +
     'Try the Konami code. Or type “sudo hire fatima” into the AI chat.',
     'font-family: Georgia, serif; font-style: italic; font-size: 16px; color: #ffc38f;',
     'color: #8b93ff;'
@@ -22,7 +22,7 @@ export function initEggs({ scene }) {
     if (idx === KONAMI.length) {
       idx = 0
       scene?.burst(gsap)
-      toast('Recruiter mode unlocked · TL;DR — she ships. ✦')
+      toast('Recruiter mode unlocked · TL;DR: interface design and data projects, with the numbers shown. ✦')
     }
   })
 }

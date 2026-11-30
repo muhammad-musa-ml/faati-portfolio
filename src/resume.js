@@ -10,19 +10,26 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const r = content.resume
 const s = r.sections
 const sheet = document.getElementById('resume-sheet')
+const linkedin = content.contact.links.find((l) => l.label === 'LinkedIn')
+const phone = content.contact.links.find((l) => l.url.startsWith('tel:'))
+const contactParts = [
+  esc(content.contact.email),
+  phone ? esc(phone.label) : '',
+  linkedin ? `<a href="${esc(linkedin.url)}">${esc(linkedin.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''
+].filter(Boolean)
 
 sheet.innerHTML = `
   <header class="rs-head">
     <h1 class="rs-name">${esc(r.headline)}</h1>
     <p class="rs-subline">${esc(r.subline)}</p>
-    <p class="rs-contactline">Lahore, Pakistan · ${esc(content.contact.email)} · github.com/fatimamohsin · linkedin.com/in/fatimamohsin</p>
+    <p class="rs-contactline">${contactParts.join(' · ')}</p>
   </header>
   <p class="rs-summary">${esc(r.summary)}</p>
 
   <h2 class="rs-h">Education</h2>
   <div class="rs-item">
     <div class="rs-row"><span class="rs-role">${esc(s.education.degree)} — <span class="rs-org">${esc(s.education.school)}</span></span><span class="rs-dates">${esc(s.education.dates)}</span></div>
-    <ul class="rs-bullets"><li>${esc(s.education.honors)}</li></ul>
+    <ul class="rs-bullets"><li>Coursework: ${esc(s.education.coursework)}</li></ul>
   </div>
 
   <h2 class="rs-h">Experience</h2>
@@ -40,12 +47,9 @@ sheet.innerHTML = `
   </div>`).join('')}
 
   <h2 class="rs-h">Skills</h2>
-  <p class="rs-skill-line"><strong>Engineering:</strong> ${esc(s.skills.engineering)}</p>
   <p class="rs-skill-line"><strong>Design:</strong> ${esc(s.skills.design)}</p>
-  <p class="rs-skill-line"><strong>Product & data:</strong> ${esc(s.skills.productData)}</p>
-
-  <h2 class="rs-h">Awards</h2>
-  ${s.awards.map((a) => `<p class="rs-award">· ${esc(a)}</p>`).join('')}
+  <p class="rs-skill-line"><strong>Data:</strong> ${esc(s.skills.data)}</p>
+  <p class="rs-skill-line"><strong>Build and languages:</strong> ${esc(s.skills.build)}</p>
 `
 
 document.getElementById('print-btn').addEventListener('click', () => window.print())

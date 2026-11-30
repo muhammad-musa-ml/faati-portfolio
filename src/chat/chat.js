@@ -124,7 +124,7 @@ export function initChat({ content, config, scene, gsap }) {
     if (/^sudo\s+hire\s+fatima/i.test(q)) {
       addMsg('user', q)
       scene?.burst(gsap)
-      await addMsg('assistant', 'Permission granted. Deploying enthusiasm… done. ✦ (Formally though: hello@fatimamohsin.dev — she answers fast.)', { typewriter: true })
+      await addMsg('assistant', 'Permission granted. Deploying enthusiasm… done. ✦ (Formally though: famkhan4@gmail.com.)', { typewriter: true })
       return
     }
 

@@ -1,4 +1,4 @@
-// Command palette — because she's still a CS grad at heart.
+// Command palette, opened with Ctrl K.
 import { lockScroll, unlockScroll } from './scroll-lock.js'
 
 export function initCmdk({ scrollTo, openChat, toggleLens }) {
@@ -25,7 +25,7 @@ export function initCmdk({ scrollTo, openChat, toggleLens }) {
     { label: 'Ask my AI twin', kicker: 'ai', run: openChat },
     { label: 'Toggle the design lens', kicker: 'meta', run: toggleLens },
     { label: 'Open the résumé', kicker: 'pdf', run: () => { location.href = './resume.html' } },
-    { label: 'Copy email address', kicker: 'hi', run: async () => { try { await navigator.clipboard.writeText('hello@fatimamohsin.dev') } catch {} } }
+    { label: 'Copy email address', kicker: 'hi', run: async () => { try { await navigator.clipboard.writeText('famkhan4@gmail.com') } catch {} } }
   ]
 
   let filtered = commands

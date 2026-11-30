@@ -53,9 +53,11 @@ export function buildSite(content) {
           </div>`).join('')}
         </div>
         <div class="edu-card" data-reveal>
-          <p class="edu-degree serif">BS Computer Science</p>
-          <p class="edu-school">LUMS — Syed Babar Ali School of Science and Engineering, Lahore · 2022–2026</p>
-          <p class="edu-honors">Dean's Honor List ×2 · HCI + ML + systems coursework</p>
+          <p class="edu-degree serif">${esc(c.education.degree)}</p>
+          <p class="edu-school">${esc(c.education.school)} · ${esc(c.education.dates)}</p>
+          <p class="edu-honors">${esc(c.education.courses)}</p>
+          <p class="edu-school">${esc(c.education.school2)}</p>
+          <p class="edu-honors">${esc(c.education.school2detail)}</p>
         </div>
       </div>
     </div>
@@ -70,7 +72,7 @@ export function buildSite(content) {
         <span class="meta-title">${esc(ch[2].nav)}</span>
       </div>
       <div class="chapter-body">
-        <h2 id="h-work" data-reveal>Things I've <em>actually shipped</em></h2>
+        <h2 id="h-work" data-reveal>Projects I <em>have built</em></h2>
         <div class="project-stack" data-lens="project-stack">
           ${c.projects.map((p, i) => `
           <article class="project-card" data-index="0${i + 1}" aria-label="${esc(p.title)}">
@@ -81,18 +83,17 @@ export function buildSite(content) {
                 <p class="pc-oneliner">${esc(p.oneLiner)}</p>
               </header>
               <div class="pc-cols">
-                <div><p class="pc-label">The itch</p><p class="pc-text">${esc(p.problem)}</p></div>
-                <div><p class="pc-label">The move</p><p class="pc-text">${esc(p.approach)}</p></div>
+                <div><p class="pc-label">The question</p><p class="pc-text">${esc(p.problem)}</p></div>
+                <div><p class="pc-label">What I did</p><p class="pc-text">${esc(p.approach)}</p></div>
                 <div>
-                  <p class="pc-label">What happened</p>
+                  <p class="pc-label">What came out</p>
                   <ul class="pc-impact">${p.impact.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>
                 </div>
                 <div class="pc-stack">${p.stack.map((s) => `<span>${esc(s)}</span>`).join('')}</div>
               </div>
             </div>
-            <div class="pc-art art-${esc(p.slug)}" role="img" aria-label="Abstract placeholder artwork for ${esc(p.title)}">
-              <span class="art-mark" aria-hidden="true">${esc(p.title[0])}</span>
-              <span class="art-note">screens on request</span>
+            <div class="pc-art art-${(i % 6) + 1}" aria-hidden="true">
+              <span class="art-mark">${esc(p.title[0])}</span>
             </div>
           </article>`).join('')}
         </div>
@@ -110,7 +111,7 @@ export function buildSite(content) {
       </div>
       <div class="chapter-body">
         <h2 id="h-lens" data-reveal>Design is <em>applied psychology</em></h2>
-        <p class="lens-intro" data-reveal>${esc(c.philosophy.intro)} <em>Don't take my word for it — run the experiments:</em></p>
+        <p class="lens-intro" data-reveal>${esc(c.philosophy.intro)} <em>Try them:</em></p>
         <div class="demo-grid" data-lens="demos">
           ${c.philosophy.principles.map((p, i) => `
           <div class="demo-card" data-demo="${i}" data-reveal style="--d:${i * 0.12}s">
@@ -192,11 +193,11 @@ export function buildSite(content) {
         <p class="contact-body" data-reveal>${esc(c.contact.body)}</p>
         <a class="contact-email" href="mailto:${esc(c.contact.email)}" data-reveal data-cursor="hover" data-cursor-label="say hi">${esc(c.contact.email)}</a>
         <div class="contact-links" data-reveal>
-          ${c.contact.links.map((l) => `<a href="${esc(l.url)}" ${l.url === '#' ? '' : 'target="_blank" rel="noopener"'}>${esc(l.label)}</a>`).join('')}
+          ${c.contact.links.map((l) => `<a href="${esc(l.url)}" ${/^https?:/.test(l.url) ? 'target="_blank" rel="noopener"' : ''}>${esc(l.label)}</a>`).join('')}
         </div>
         <div class="ai-invite" data-reveal data-lens="ai-invite">
           <h3>Short on time? Interview my AI twin.</h3>
-          <p>It knows my projects, my stack, and — unusually for an AI — exactly what I <em>haven't</em> done.</p>
+          <p>It answers from my notes about my projects and my tools, and it says plainly what I have <em>not</em> done.</p>
           <button type="button" class="ai-pill" data-open-chat data-cursor="hover"><span class="ai-star" aria-hidden="true">✦</span> Start the interview</button>
         </div>
         <p class="contact-closing" data-reveal>${esc(c.contact.closing)}</p>

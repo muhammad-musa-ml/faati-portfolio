@@ -1,40 +1,32 @@
 # faati-portfolio
 
-A hand-built, scroll-driven 3D portfolio — **"an observatory at the edge of dawn"** — with an honesty-first AI twin.
+The portfolio site of Fatima Mohsin Khan, UI/UX designer and data analyst: a scroll-driven page with a particle sky, project cards, three small psychology experiments, a skills section and a chat page that answers questions from a notes file.
 
-**Live:** https://muhammad-musa-ml.github.io/faati-portfolio/ · **AI twin deep link:** https://muhammad-musa-ml.github.io/faati-portfolio/#ai · **Résumé:** https://muhammad-musa-ml.github.io/faati-portfolio/resume.html
-
-> ⚠️ All personal details are **clearly-labeled demo content** (see [CONTENT-GUIDE.md](./CONTENT-GUIDE.md)) until the real bio lands. The engineering is real; the persona is a placeholder.
+**Live:** https://muhammad-musa-ml.github.io/faati-portfolio/ · **Résumé page:** https://muhammad-musa-ml.github.io/faati-portfolio/resume.html
 
 ## What's inside
 
-- **The living sky** — one draw-call of ~16k GPU particles that morphs through seven procedural formations (nebula → helix → torus knot → eye → wave → heart → beacon) as you scroll, with the palette traveling from midnight to dawn. Custom GLSL, no models, no textures, cursor-reactive.
-- **Seven chapters** — hero, education timeline, sticky project case studies, an interactive design-psychology lab (Hick's law / Fitts's law / Von Restorff experiments that measure *your* behavior), skills, personal, contact.
-- **The design lens (◐)** — toggle it and the site annotates its own UX decisions with the psychology behind them. The portfolio practices what it preaches.
-- **Fatima's AI twin** — a chat grounded in [`public/persona/knowledge.md`](./public/persona/knowledge.md) with an explicit honesty contract: it says "no, I haven't done that" *first*, then bridges to transferable evidence. Includes an anti-hallucination "things I have NOT done" list.
-- **Command palette** (`Ctrl/⌘ K`), custom cursor, Konami code, `sudo hire fatima`, print-ready résumé page, reduced-motion + no-WebGL fallbacks, full keyboard navigation.
+- **The sky:** about 16,000 GPU particles in one draw call that morph through seven formations as you scroll, written in GLSL with no models or textures.
+- **Seven chapters:** hero, education timeline, project cards, three experiments (Hick's law, Fitts's law, the Von Restorff effect) that measure your own behavior in the browser, skills, a few personal facts and contact.
+- **The design lens:** a toggle that marks the site's own design decisions with the psychology behind them.
+- **An AI twin:** a chat that answers from [`public/persona/knowledge.md`](./public/persona/knowledge.md). It states what is not in the notes before it answers anything else, and the notes include a list of things the project work did not do.
+- **Also:** a command palette (`Ctrl/⌘ K`), a printable résumé page, reduced-motion and no-WebGL fallbacks and full keyboard navigation.
 
 ## Stack
 
-Vite 8 · vanilla JS · three.js (custom ShaderMaterial) · GSAP ScrollTrigger · Lenis · self-hosted fonts (Instrument Serif, Bricolage Grotesque, Spline Sans Mono). No frameworks, no templates, no trackers, $0/month.
+Vite 8, vanilla JavaScript, three.js (a custom ShaderMaterial), GSAP ScrollTrigger and Lenis, with self-hosted fonts (Instrument Serif, Bricolage Grotesque and Spline Sans Mono). No frameworks, no trackers.
 
-## AI providers (all free)
+## The chat
 
-The chat tries providers in order and degrades gracefully:
+The chat tries providers in order and falls back gracefully:
 
-| Tier | Provider | Needs | Quality |
-|------|----------|-------|---------|
-| 1 | Gemini 2.5 Flash | free AI Studio key in `public/config.json` | best |
-| 2 | Pollinations.ai | nothing (keyless) | currently blocked for browser origins (Turnstile) — kept as a free retry |
-| 3 | Offline notes | nothing | 20 curated Q&As, honestly labeled "offline mode" |
+| Tier | Provider | Needs |
+|------|----------|-------|
+| 1 | Gemini 2.5 Flash | a free API key in `public/config.json` |
+| 2 | Pollinations.ai | nothing; currently blocked for browser origins, kept as a free retry |
+| 3 | Offline notes | nothing; the Q&A in `public/persona/faq.json`, labeled as offline mode |
 
-### Go fully live in ~2 minutes (recommended)
-
-1. Visit **aistudio.google.com** → "Get API key" → create key (free, **no credit card**, cannot incur charges).
-2. Put it in [`public/config.json`](./public/config.json): `"geminiApiKey": "AIza…"` — editable directly on GitHub's web UI; the site redeploys automatically.
-3. (Recommended) Restrict the key: console.cloud.google.com → APIs & Services → Credentials → your key → *Application restrictions: Websites* → add `https://<user>.github.io/*`; *API restrictions* → Generative Language API only.
-
-The key ships client-side by design: it is quota-capped (~250 requests/day), referrer-restricted, and attached to no billing — worst case someone exhausts the day's free quota and the twin falls back to offline notes.
+No key is set yet, so the chat runs in offline mode. A key placed in `public/config.json` ships to the browser by design, so it should be restricted to this site's address and to the Generative Language API and be attached to no billing.
 
 ## Develop
 
@@ -44,13 +36,12 @@ npm run dev      # http://localhost:5173
 npm run build    # dist/
 ```
 
-`?instant` skips the boot choreography; `?instant&at=work` lands on a chapter (used by automated screenshots).
+`?instant` skips the boot animation, and `?instant&at=work` opens a chapter directly.
 
 ## Deploy
 
-Pushing to `main` triggers `.github/workflows/deploy.yml` (build → GitHub Pages). If the repo moves to a new account: Settings → Pages stays on "GitHub Actions", and update `base` in [`vite.config.js`](./vite.config.js) if the repo name changes.
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. If the repository moves to another account, Pages stays on "GitHub Actions", and `base` in [`vite.config.js`](./vite.config.js) changes only if the repository name changes.
 
-## Swap in the real person
+## Content
 
-Everything editable lives in three files — see **[CONTENT-GUIDE.md](./CONTENT-GUIDE.md)**:
-`src/content/site-content.json` (site copy) · `public/persona/knowledge.md` (AI grounding) · `public/persona/faq.json` (offline answers).
+All the words live in three files, described in [CONTENT-GUIDE.md](./CONTENT-GUIDE.md): `src/content/site-content.json` (the site and résumé page), `public/persona/knowledge.md` (what the chat knows) and `public/persona/faq.json` (the offline answers).

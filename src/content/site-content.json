@@ -1,213 +1,327 @@
 {
   "meta": {
-    "title": "Fatima Mohsin Khan — Software Engineer & Product Designer",
-    "description": "Fatima Mohsin Khan builds interfaces grounded in psychology and ships the code behind them. LUMS CS '26. Portfolio, projects, and an honest AI twin."
+    "title": "Fatima Mohsin Khan | UI/UX Designer and Data Analyst",
+    "description": "Fatima Mohsin Khan, LUMS Computer Science class of 2026. Interface design, accessibility and data analysis projects, with English and Arabic layouts."
   },
   "hero": {
-    "greetings": ["Hello", "السلام علیکم", "Salut", "Hola", "Ciao"],
+    "greetings": ["Hello", "السلام علیکم"],
     "name": "Fatima Mohsin Khan",
-    "roles": ["Software Engineer", "Product Designer", "UI/UX Engineer"],
-    "dedication": "The life and girlfriend of Musa",
-    "tagline": "I design with psychology. I ship with code.",
-    "sub": "LUMS CS '26 — building interfaces that respect how people actually think.",
+    "roles": ["UI/UX designer", "Data analyst"],
+    "tagline": "I design interfaces people can use, and I check the numbers behind them.",
+    "sub": "Computer Science graduate of LUMS, class of 2026, with projects in interface design, accessibility and data analysis.",
     "scrollCue": "Scroll to explore"
   },
   "chapters": [
     { "id": "intro", "kicker": "00", "title": "Hello", "nav": "Intro" },
     { "id": "foundations", "kicker": "01", "title": "Foundations", "nav": "Education" },
     { "id": "work", "kicker": "02", "title": "The Work", "nav": "Projects" },
-    { "id": "lens", "kicker": "03", "title": "The Lens", "nav": "Philosophy" },
+    { "id": "lens", "kicker": "03", "title": "The Lens", "nav": "Psychology" },
     { "id": "toolkit", "kicker": "04", "title": "Toolkit", "nav": "Skills" },
     { "id": "offscreen", "kicker": "05", "title": "Offscreen", "nav": "Beyond Work" },
     { "id": "contact", "kicker": "06", "title": "Let's Talk", "nav": "Contact" }
   ],
   "timeline": [
-    { "year": "2022", "title": "First semester at LUMS", "body": "Started BS Computer Science, unsure whether I'd end up in engineering or design." },
-    { "year": "2023", "title": "First Dean's Honor List", "body": "Fall 2023. Also the semester I took Intro to Visual Design almost by accident." },
-    { "year": "2024", "title": "Software engineering internship", "body": "Joined Lumen Loop for the summer, building full-stack scheduling features for campus societies." },
-    { "year": "2024", "title": "Design Lead, LUMS Design Collective", "body": "Started running critique sessions and workshops for the campus design community." },
-    { "year": "2025", "title": "Product design internship", "body": "Joined Notch Studio, running user research and building a client design system." },
-    { "year": "2026", "title": "Graduated LUMS", "body": "Finished with a second Dean's Honor List and Sahulat, my capstone, already live with real users." }
+    { "year": "2022", "title": "Finished school in Riyadh", "body": "Completed my A-Levels at Manarat Al-Riyadh International School, where I was Head of the Photography Club." },
+    { "year": "2022", "title": "Started at LUMS", "body": "Began the B.Sc. in Computer Science in September 2022 and joined the design department of SPADES, one of the first societies I joined as a first-year student." },
+    { "year": "2023", "title": "Media and IT department", "body": "Joined the media and IT department of the LUMS Students' Mathematics Society and the LUMS Culinary Club. I designed three to four posters for Sigma, the mathematics society's flagship event, increasing Instagram engagement by 40%." },
+    { "year": "2024", "title": "Serenity Now", "body": "My Human Computer Interaction project: interviews and surveys with university students, then a calming interface designed in Figma and refined after usability testing." },
+    { "year": "2025", "title": "CodeKids", "body": "My software engineering project: a learning management system on the MERN stack with a dashboard, messaging and a gamification system." },
+    { "year": "2025", "title": "Senior capstone", "body": "Dus Pattay & Khoj, a screening tool for early ADHD identification in children in Pakistan, from expert interviews and school visits to interactive Figma prototypes." },
+    { "year": "2026", "title": "Graduated from LUMS", "body": "Finished the B.Sc. in Computer Science in May 2026, then built ten more projects in bilingual interface design, accessibility and data analysis." }
   ],
+  "education": {
+    "degree": "B.Sc. Computer Science",
+    "school": "Lahore University of Management Sciences (LUMS)",
+    "dates": "September 2022 to May 2026",
+    "courses": "Computational Problem Solving, OOP, Data Structures, Network Centric Computing, Machine Learning, Data Science, Calculus I and II, Linear Algebra, Discrete Mathematics",
+    "school2": "Manarat Al-Riyadh International School, Riyadh, Saudi Arabia · graduated 2022",
+    "school2detail": "A-Levels: 2 A* and 1 A · O-Levels: 6 A* and 1 A"
+  },
   "projects": [
     {
-      "slug": "rasta",
-      "title": "Rasta",
-      "category": "Full-stack · 2024",
-      "oneLiner": "An accessibility-first wayfinding app for the LUMS campus.",
-      "problem": "A visually impaired classmate couldn't use the existing campus map with a screen reader.",
-      "approach": "Built full keyboard navigation, ARIA-labeled route steps, high-contrast mode, and an audio building-description mode.",
+      "slug": "dus-pattay-khoj",
+      "title": "Dus Pattay & Khoj",
+      "category": "Senior capstone · Figma",
+      "oneLiner": "A screening tool for early ADHD identification in children in Pakistan, with a parent-facing and a clinician-facing application.",
+      "problem": "Early identification and assessment of ADHD in children in Pakistan needed a tool that both parents and clinicians could use.",
+      "approach": "I ran expert interviews, school visits and clinical observations, then led the Figma design from user flows to a reusable component library, high-fidelity screens and interactive prototypes built with Smart Animate and modal overlays.",
       "impact": [
-        "Used by roughly 80 students in its first semester",
-        "Full keyboard and screen-reader navigation across every route",
-        "Won 1st place, Accessibility Tech track, Indus Valley Hackathon"
+        "Research input from psychologists, psychiatrists, teachers and school administrators",
+        "Visual and audio interactions for users with potential reading difficulties",
+        "Interaction patterns and information hierarchy refined after expert feedback"
       ],
-      "stack": ["React", "Node.js", "Mapbox GL", "PostgreSQL"],
-      "lensNote": "Leaned on clear, consistent feedback cues so non-visual navigation never left a user guessing what happened."
+      "stack": ["Figma", "Smart Animate"]
     },
     {
-      "slug": "alfaaz",
-      "title": "Alfaaz",
-      "category": "ML / NLP · 2025",
-      "oneLiner": "An Urdu-language tool that summarizes long news articles into three sentences.",
-      "problem": "Most summarization tools handle English well and treat Urdu as an afterthought.",
-      "approach": "Fine-tuned a multilingual transformer model with custom Urdu preprocessing, served through a FastAPI backend.",
+      "slug": "serenity-now",
+      "title": "Serenity Now",
+      "category": "Human Computer Interaction project · Figma",
+      "oneLiner": "A calming interface for university students.",
+      "problem": "I wanted to know the needs and pain points of university students before designing anything.",
+      "approach": "I interviewed and surveyed students, then led the Figma design from user flows and wireframes to interactive prototypes aimed at accessibility, clarity and minimal cognitive load.",
       "impact": [
-        "72% agreement with human reference summaries",
-        "Tested on a self-built 50-article held-out set",
-        "Custom Urdu word-segmentation preprocessing pipeline"
+        "Interviews and surveys with university students guided the UX design",
+        "Usability testing led to changes in navigation, visual hierarchy and typography",
+        "Iterated on color, component consistency and typography"
       ],
-      "stack": ["Python", "Hugging Face Transformers", "FastAPI", "Docker"],
-      "lensNote": "Kept summaries to exactly three sentences on purpose, respecting how much a reader will actually scan before moving on."
+      "stack": ["Figma"]
     },
     {
-      "slug": "marrow",
-      "title": "Marrow",
-      "category": "Design system · 2025",
-      "oneLiner": "A shared component library so I'd stop rebuilding the same button every semester.",
-      "problem": "Every new project meant rebuilding the same buttons, modals, and forms from scratch.",
-      "approach": "Built 25+ accessible React components with Storybook docs, a shared design-token system, and a synced Figma library.",
+      "slug": "design-system-kit",
+      "title": "Design System Kit",
+      "category": "Design system · accessibility",
+      "oneLiner": "A small design system in plain HTML, CSS and JavaScript, with a documentation site that has English and Arabic modes.",
+      "problem": "My two interface prototypes each kept their own colors and spacing, and neither had an accessibility record.",
+      "approach": "I wrote one set of design tokens and seven component stylesheets, a documentation site that switches between left-to-right and right-to-left with the HTML dir attribute, and a WCAG 2.2 AA audit generated from data.",
       "impact": [
-        "25+ documented, accessible components",
-        "Used across 3 of my own other projects",
-        "One shared token system replacing inconsistent one-off styles"
+        "71 design tokens and seven component stylesheets; the Arabic interface strings are placeholders and the documentation text stays in English",
+        "Audited 107 color pairs in the light and dark themes: 26 of 214 checks failed on the first run, and 10 token changes fixed every failure",
+        "Found layout failures the contrast audit missed, such as checkboxes below the 24-pixel minimum and a right-to-left page that scrolled sideways at 375px"
       ],
-      "stack": ["React", "TypeScript", "Storybook", "Figma"],
-      "lensNote": "Standardized interaction patterns using the Von Restorff effect deliberately, so the one button that matters on a screen still stands out."
+      "stack": ["HTML", "CSS", "JavaScript"]
     },
     {
-      "slug": "sahulat",
-      "title": "Sahulat",
-      "category": "Capstone · 2026",
-      "oneLiner": "A peer-tutoring marketplace connecting LUMS students, launched to real users before graduation.",
-      "problem": "Students needing help in a course had no easy way to find peers who'd already done well in it.",
-      "approach": "Designed and built a two-sided marketplace with scheduling, reviews, and Stripe-based session payments.",
+      "slug": "clinic-booking",
+      "title": "Clinic Booking",
+      "category": "Interface design · English and Arabic",
+      "oneLiner": "A bilingual appointment flow with a review step, unavailable slots and a confirmation screen.",
+      "problem": "How can someone choose an appointment without losing context when they switch language or change the date?",
+      "approach": "Visit type, date and time stay on one screen, with a right-to-left Arabic layout and a review step that repeats the choices before confirmation. Changing the date clears the time because availability belongs to the date, and the page says so.",
       "impact": [
-        "210 registered users, 340 completed sessions",
-        "4.6/5 average rating across 190 reviews",
-        "Launched to my own graduating cohort before I graduated"
+        "Evaluated against Nielsen's ten usability heuristics: 17 problems found, 15 fixed and 2 left open",
+        "Raised time slot border contrast from 2.60:1 to 3.45:1 and linked the error message to the time options with aria-describedby",
+        "No participant has used it yet; the evaluation was my own, on sample availability data"
       ],
-      "stack": ["Next.js", "PostgreSQL", "Stripe", "Tailwind CSS"],
-      "lensNote": "Reduced the booking flow to the fewest possible taps, treating every extra screen as a chance to lose someone who was already unsure."
+      "stack": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "slug": "returns-desk",
+      "title": "Returns Desk",
+      "category": "Interface design · English and Arabic",
+      "oneLiner": "A bilingual staff interface for reviewing return requests and recording a local decision.",
+      "problem": "How can store staff inspect a return and give a clear decision without changing the wrong order?",
+      "approach": "One row per request, a review dialog that keeps keyboard focus inside it, a required reason for declined returns, read-only completed requests and an undo for the latest decision.",
+      "impact": [
+        "Evaluated against Nielsen's ten usability heuristics: 21 problems found, 17 fixed and 4 left open",
+        "Added an Undo button after the evaluation showed staff could not reverse a decision",
+        "Reworked the queue for 390px screens and Arabic, with a sticky last column and controls at least 44px tall",
+        "No participant has used it yet; the requests are made up"
+      ],
+      "stack": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "slug": "bilingual-dashboard",
+      "title": "Bilingual Tourism Dashboard",
+      "category": "Data visualization · English and Arabic",
+      "oneLiner": "Official Saudi tourism statistics as an English and Arabic dashboard, with SVG charts and a table behind every chart.",
+      "problem": "My earlier dashboards for these tourism figures were English-only static pages.",
+      "approach": "I drew five SVG charts with my own code and added a language switch that mirrors the whole layout, a table view and arrow-key navigation for every chart, and a check of the figures against my earlier Python analysis.",
+      "impact": [
+        "Series are marked by dash, marker shape or label as well as color, so color never carries meaning alone",
+        "Showed the Saudi share of tourism employees to two decimals, because rounded to one decimal it appears to fall 1.4 points when the real fall is 1.48 points",
+        "Chart types chosen from the question each answers: lines for change over time, diverging bars for signed change, no pie chart"
+      ],
+      "stack": ["JavaScript", "SVG", "HTML", "CSS"]
+    },
+    {
+      "slug": "saudi-tourism-analysis",
+      "title": "Saudi Tourism Establishments",
+      "category": "SQL, Python and Excel",
+      "oneLiner": "National tourism figures from the General Authority for Statistics, checked against the published source.",
+      "problem": "What changed in hotel occupancy and tourism employment between quarters, and which figures can be added up?",
+      "approach": "I transcribed the official figures by hand and checked them, calculated quarter-on-quarter changes with SQL LAG and checked them in pandas, and built an Excel comparison with a chart and a browser dashboard with a measure selector.",
+      "impact": [
+        "From Q1 2024 to Q1 2025 hotel occupancy rose 2.1 percentage points while occupancy at serviced apartments and other hospitality facilities fell 3.8 points",
+        "National tourism employment rose 4.1% (38,954 employees) while Saudi employment fell by 4,344",
+        "Employee counts are kept separate from percentage measures, so no invalid totals are shown"
+      ],
+      "stack": ["Python", "SQL", "Excel"]
+    },
+    {
+      "slug": "retail-returns-analysis",
+      "title": "Retail Sales & Returns",
+      "category": "SQL, Python and Excel",
+      "oneLiner": "Synthetic retail orders and refunds, cleaned, reconciled and reported in SQL, Python and Excel.",
+      "problem": "Joining refunds and products before adding them up inflates return rates.",
+      "approach": "I quarantined conflicting duplicates and invalid records, pre-aggregated refunds by line and products by order before the joins, stored money as integer halalas and rejected refunds above the remaining sale value.",
+      "impact": [
+        "Reconciled sales of 308,150 Saudi riyals and refunds of 22,993 riyals with SQL and Python",
+        "Excel SUMIFS and COUNTIFS reports with a chart and a reconciliation view",
+        "Wrote Power Query import steps and DAX measures for Power BI; they have not been run in Power BI Desktop",
+        "The data is synthetic, generated with a fixed seed"
+      ],
+      "stack": ["Python", "SQL", "Excel", "DAX"]
+    },
+    {
+      "slug": "funnel-ab-test",
+      "title": "Checkout Funnel A/B Test",
+      "category": "Experiment analysis · Python and SQL",
+      "oneLiner": "A simulated checkout experiment with a funnel, a sample ratio check, a guardrail metric and a decision memo.",
+      "problem": "A readout should not report a lift from a test whose groups were split unevenly.",
+      "approach": "I built the funnel in SQL on SQLite after removing duplicate events and a bot-like user, estimated the lift with a two-proportion z-test, checked an approval-rate guardrail and wrote the ship decision as a memo.",
+      "impact": [
+        "A +4.00 point lift in checkout completion, with a 95% interval of +2.17 to +5.83",
+        "The sample ratio check fires on a file with 937 users removed (chi-square 18.39); without it the same code reports a +13.80 point lift",
+        "Simulated data: 30,000 users over 14 days"
+      ],
+      "stack": ["Python", "SQL", "SQLite"]
+    },
+    {
+      "slug": "metric-layer",
+      "title": "SQL Metric Layer",
+      "category": "Metric definitions · SQL",
+      "oneLiner": "Eleven KPIs as SQLite views over the synthetic retail, service and supplier data, with a written dictionary.",
+      "problem": "A KPI means different things to different people until its grain, numerator, denominator and edge cases are written down.",
+      "approach": "I designed the views and a dictionary entry for each KPI, wrote automated data checks for keys, required fields, accepted values, references and a reconciliation of every metric to the raw tables, and planted defects in copies of the data to show the checks can fail.",
+      "impact": [
+        "144 data checks",
+        "A two-day grace period for the on-time-in-full rule moved the rate from 4.91% to 11.94%; both versions stay as separate views that rebuild from the scripts"
+      ],
+      "stack": ["SQL", "SQLite", "Python"]
+    },
+    {
+      "slug": "service-operations",
+      "title": "Service Request SLA Analysis",
+      "category": "SQL and pandas",
+      "oneLiner": "A service-level analysis of generated tickets that counts overdue open requests.",
+      "problem": "A report that counts only resolved tickets leaves out the overdue ones that are still open.",
+      "approach": "I set the SLA denominator in SQL so a ticket enters only once its deadline has passed, validated tickets before loading them into SQLite and exported a filterable browser report.",
+      "impact": [
+        "An SLA breach rate of 50.68%, against 42.08% when only resolved tickets are counted",
+        "210 overdue open tickets drop out of a resolved-only report",
+        "The data is synthetic, generated with a fixed seed"
+      ],
+      "stack": ["Python", "SQL", "pandas"]
+    },
+    {
+      "slug": "supplier-delivery",
+      "title": "Supplier Delivery OTIF",
+      "category": "SQL and Python",
+      "oneLiner": "On-time-in-full delivery scored for each order from partial receipts.",
+      "problem": "With partial receipts, one late or short line has to fail the whole order.",
+      "approach": "I used SQL running totals of partial receipts to find when each order line was filled and ignored receipts after the observation cutoff.",
+      "impact": [
+        "Of 509 eligible generated orders, 25 met every promised date (4.91%); the generator makes late and partial deliveries on purpose",
+        "6,262 units were still outstanding at the observation cutoff",
+        "The data is synthetic, generated with a fixed seed"
+      ],
+      "stack": ["Python", "SQL"]
+    },
+    {
+      "slug": "codekids",
+      "title": "CodeKids Learning Management System",
+      "category": "Software engineering project · MERN",
+      "oneLiner": "An interactive learning management system for student learning and teacher management.",
+      "problem": "A system that supports both student learning and teacher management in one place.",
+      "approach": "I designed the dashboard UI and built the system on the MERN stack, with a real-time messaging and notifications module and a gamification system to drive student engagement.",
+      "impact": [
+        "A dashboard UI, a messaging and notifications module and a gamification system"
+      ],
+      "stack": ["MongoDB", "Express", "React", "Node.js"]
     }
   ],
   "philosophy": {
-    "intro": "I don't separate design taste from engineering judgment. Every layout or flow decision I make traces back to a specific idea about attention, memory, or motivation. Naming the principle keeps me honest about whether it actually worked.",
+    "intro": "Interface design leans on a few well-tested findings from psychology. Here are three of them as small experiments that measure your own behavior in this browser.",
     "principles": [
-      { "name": "Hick's Law", "claim": "More choices on screen means slower decisions, so I cut options before I add polish.", "demoLabel": "Try it — find the button" },
-      { "name": "Fitts's Law", "claim": "The more often an action matters, the bigger and closer its target should be.", "demoLabel": "Try it — hit the target" },
-      { "name": "Von Restorff effect", "claim": "One item that looks different gets remembered; everything else should look calm.", "demoLabel": "Try it — what stood out?" }
+      { "name": "Hick's Law", "claim": "The more choices there are on screen, the longer a decision takes.", "demoLabel": "Try it: find the button" },
+      { "name": "Fitts's Law", "claim": "The bigger and closer a target is, the faster it is to hit.", "demoLabel": "Try it: hit the target" },
+      { "name": "Von Restorff effect", "claim": "An item that looks different from its neighbors is the one people remember.", "demoLabel": "Try it: what stood out?" }
     ]
   },
   "skills": {
     "groups": [
-      { "label": "Engineering", "items": ["React", "Next.js", "Node.js", "FastAPI", "PostgreSQL", "TypeScript", "Python", "REST API design"] },
-      { "label": "Design", "items": ["Figma", "User research", "Usability testing", "Wireframing & prototyping", "Design systems", "Interaction design principles", "Accessibility (ARIA)"] },
-      { "label": "Product & Data", "items": ["Product scoping", "Pandas", "Scikit-learn basics", "Hugging Face Transformers", "Analytics dashboards", "Stakeholder presentations"] }
+      { "label": "Design", "items": ["Figma", "Smart Animate", "UX research", "Usability testing", "Heuristic evaluation", "Design systems", "Prototyping", "Wireframing", "User flows", "Accessibility (WCAG 2.2)", "Right-to-left layouts", "Canva"] },
+      { "label": "Data", "items": ["Python", "SQL", "SQLite", "pandas", "SciPy", "statsmodels", "matplotlib", "Excel", "Power BI", "Statistics", "A/B testing", "Data cleaning and validation", "KPI definitions"] },
+      { "label": "Build and languages", "items": ["HTML", "CSS", "JavaScript", "SVG", "MERN stack", "C++", "Visual Basic", "Machine Learning (coursework)", "Data Science (coursework)", "Arabic (basic to conversational)"] },
+      { "label": "Media", "items": ["Photography", "Videography", "Video editing", "CapCut"] }
     ],
-    "note": "I go deep where a project demanded it, not evenly everywhere. Ask me what I haven't done — I'll tell you straight."
+    "note": "These are the tools my projects and courses used. My Arabic is basic to conversational, and I say so."
   },
   "offscreen": {
-    "intro": "The parts of the timeline that didn't make it into a project card.",
+    "intro": "A few things that did not fit on a project card.",
     "facts": [
-      "I can recite most of Nielsen Norman Group's usability heuristics from memory.",
-      "I keep a running note of UI patterns that annoyed me that day, past 200 entries now.",
-      "I read music before I learned to code, and I still think in rhythm when I think about pacing.",
-      "My best debugging happens in the LUMS library reading room around 11pm.",
-      "I've never shipped a mobile app to an app store, and it bothers me more than it should.",
-      "I organized a 60-person campus workshop and was more nervous presenting it than defending my capstone."
+      "I finished school in Riyadh, where I was Head of the Photography Club.",
+      "SPADES, the design society, was one of the first societies I joined at LUMS.",
+      "I photograph and film events, then edit the footage in CapCut.",
+      "No participant has used my clinic booking and returns desk prototypes yet. So far I have evaluated them myself against Nielsen's ten usability heuristics.",
+      "I have not used a screen reader to test my interfaces. I check accessibility by reading the code and the browser's accessibility tree.",
+      "No fluent Arabic reader has reviewed the Arabic text in my projects."
     ],
     "values": [
-      { "name": "Specific over abstract", "body": "Every project started with one real person's real complaint." },
-      { "name": "Communicate early, then build", "body": "I over-align at the start so I can go quiet and just ship." },
-      { "name": "Name the principle", "body": "If I can't say why a decision helps, it's still a guess." }
+      { "name": "Say what is simulated", "body": "Every project README says which data is real and which I generated." },
+      { "name": "Color never works alone", "body": "Charts mark series by dash, marker shape or label as well as color." },
+      { "name": "Define it before counting it", "body": "The metric layer writes each KPI's grain, numerator, denominator and edge cases before any number is reported." }
     ]
   },
   "contact": {
     "headline": "Let's talk",
-    "body": "I'm available now, open to relocating, and open to remote or hybrid roles. Reach out and I'll get back to you directly.",
-    "email": "hello@fatimamohsin.dev",
+    "body": "I am looking for entry-level UI/UX design and data analyst roles. Email me, call me or message me on LinkedIn.",
+    "email": "famkhan4@gmail.com",
     "links": [
-      { "label": "GitHub", "url": "#" },
-      { "label": "LinkedIn", "url": "#" },
-      { "label": "Dribbble", "url": "#" }
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/fatima-mohsin-khan-9b1167272/" },
+      { "label": "+966 58 023 1238", "url": "tel:+966580231238" }
     ],
     "closing": "Thanks for scrolling this far. Say hello."
   },
   "chat": {
     "title": "Fatima's AI twin",
-    "subtitle": "Grounded in her real portfolio. Honest by design.",
-    "welcome": "Hi, I'm Fatima's AI twin. Ask me about her projects, her stack, or her design process. I'll also tell you straight when something's outside what she's actually done.",
-    "chips": ["What's her strongest project?", "Is she more engineer or designer?", "Can she do quantum physics?", "How does she work in a team?", "Is she available to hire?"],
+    "subtitle": "Answers only from her notes. Says so when it does not know.",
+    "welcome": "Hi, I'm Fatima's AI twin. Ask me about her projects, her tools or how she works. If something is outside what she has done, I will say so.",
+    "chips": ["Which project should I look at first?", "Is she a designer or a data analyst?", "Has she tested with real users?", "Does she know Power BI?", "Can she do quantum physics?"],
     "disclaimer": "This AI may summarize loosely. Verify anything specific with the human Fatima."
   },
   "footer": {
-    "line": "Designed & built from scratch — three.js, GSAP, and an unreasonable love of easing curves.",
+    "line": "Made with three.js, GSAP and Vite.",
     "credit": "© 2026 Fatima Mohsin Khan"
   },
   "resume": {
     "headline": "Fatima Mohsin Khan",
-    "subline": "Software Engineer · Product Designer",
-    "summary": "LUMS CS '26 graduate building interfaces grounded in psychology and shipping the full-stack code behind them.",
+    "subline": "UI/UX designer · Data analyst",
+    "summary": "Computer Science graduate of LUMS, class of 2026, with projects in interface design, accessibility and data analysis, including English and Arabic layouts.",
     "sections": {
       "education": {
-        "school": "LUMS — Syed Babar Ali School of Science and Engineering",
-        "degree": "BS Computer Science",
-        "dates": "2022–2026",
-        "honors": "Dean's Honor List (Fall 2023, Spring 2025)"
+        "school": "Lahore University of Management Sciences (LUMS)",
+        "degree": "B.Sc. Computer Science",
+        "dates": "Sep 2022 - May 2026",
+        "coursework": "Data Science, Machine Learning, Data Structures, OOP, Computational Problem Solving, Network Centric Computing, Linear Algebra, Calculus I and II, Discrete Mathematics"
       },
       "experience": [
         {
-          "company": "Lumen Loop",
-          "title": "Software Engineering Intern",
-          "dates": "Summer 2024",
+          "company": "LUMS Students' Mathematics Society and LUMS Culinary Club",
+          "title": "Member of Media and IT Department",
+          "dates": "Oct 2023 - May 2024",
           "bullets": [
-            "Built a full-stack RSVP and attendance-tracking feature used by 14 campus societies",
-            "Cut event-listing page load time from 2.8s to 1.4s by batching API calls"
+            "Designed three to four posters for Sigma, the mathematics society's flagship event, increasing Instagram engagement by 40%",
+            "Photographed and filmed society events, then organized and curated the media for social content",
+            "Edited video content in CapCut"
           ]
         },
         {
-          "company": "Notch Studio",
-          "title": "Product Design Intern",
-          "dates": "Summer 2025",
+          "company": "Society for Promotion and Development of Engineering and Science (SPADES)",
+          "title": "Member of the Design Department",
+          "dates": "Oct 2022 - May 2023",
           "bullets": [
-            "Ran 9 user interviews and 2 usability rounds, cutting client onboarding drop-off by ~18%",
-            "Designed a 40-component design system in Figma, replacing three inconsistent UI patterns"
+            "Worked with the society's design team in Canva",
+            "Its social media pages drew three times the interactions of the previous year's event logo reveal"
           ]
         }
       ],
       "projects": [
-        {
-          "name": "Sahulat",
-          "bullets": [
-            "Peer-tutoring marketplace launched to my LUMS cohort with 210 users and 340 completed sessions",
-            "Built end-to-end with Next.js, PostgreSQL, and Stripe payments"
-          ]
-        },
-        {
-          "name": "Rasta",
-          "bullets": [
-            "Accessibility-first campus wayfinding app used by ~80 students in its first semester",
-            "Won 1st place, Accessibility Tech track, Indus Valley Hackathon"
-          ]
-        },
-        {
-          "name": "Alfaaz",
-          "bullets": [
-            "Urdu-language NLP summarizer reaching 72% agreement with human reference summaries",
-            "Fine-tuned a multilingual transformer model served via FastAPI"
-          ]
-        }
+        { "name": "Dus Pattay & Khoj, senior capstone", "bullets": ["Designed a screening tool for early ADHD identification in children in Pakistan, with a parent-facing and a clinician-facing application, and led the Figma design from user flows to a reusable component library and interactive prototypes"] },
+        { "name": "Serenity Now", "bullets": ["Led the UI/UX design of a calming interface for university students in Figma, guided by interviews, surveys and usability testing"] },
+        { "name": "Design System Kit", "bullets": ["Built a design system in HTML, CSS and JavaScript with 71 design tokens and a documentation site with English and Arabic modes, and audited 107 color pairs against WCAG 2.2 AA"] },
+        { "name": "Clinic Booking and Returns Desk", "bullets": ["Prototyped two bilingual interfaces with right-to-left Arabic layouts and evaluated both against Nielsen's ten usability heuristics"] },
+        { "name": "Bilingual Tourism Dashboard", "bullets": ["Implemented an English and Arabic dashboard of official Saudi tourism statistics with five SVG charts and a table behind each chart"] },
+        { "name": "Saudi Tourism Establishments, Retail Sales & Returns", "bullets": ["Analyzed official tourism data and synthetic retail data with SQL, Python and Excel, and wrote Power Query import steps and DAX measures for Power BI"] },
+        { "name": "Checkout Funnel A/B Test, SQL Metric Layer", "bullets": ["Estimated a +4.00 point lift with a two-proportion z-test on simulated data, and designed a SQL metric layer for 11 KPIs with 144 data checks"] },
+        { "name": "Service Request SLA Analysis, Supplier Delivery OTIF", "bullets": ["Measured an SLA breach rate of 50.68% on generated tickets and scored 509 generated supplier orders for on-time-in-full delivery"] },
+        { "name": "CodeKids Learning Management System", "bullets": ["Developed an interactive learning management system on the MERN stack with a dashboard, messaging and a gamification system"] }
       ],
       "skills": {
-        "engineering": "React, Next.js, Node.js, FastAPI, PostgreSQL, TypeScript, Python",
-        "design": "Figma, user research, usability testing, design systems, accessibility",
-        "productData": "Pandas, Scikit-learn basics, Hugging Face Transformers, analytics dashboards"
-      },
-      "awards": [
-        "Dean's Honor List, Fall 2023 and Spring 2025",
-        "1st place, Indus Valley Hackathon (Accessibility Tech track), 2025"
-      ]
+        "design": "Figma, Smart Animate, UX research, usability testing, heuristic evaluation, design systems, accessibility (WCAG 2.2), right-to-left layouts, Canva",
+        "data": "Python, SQL, SQLite, pandas, SciPy, statsmodels, matplotlib, Excel, Power BI, statistics, A/B testing",
+        "build": "HTML, CSS, JavaScript, SVG, MERN stack, Machine Learning and Data Science (coursework), Arabic (basic to conversational)"
+      }
     }
   }
 }
