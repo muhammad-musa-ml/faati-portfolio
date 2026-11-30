@@ -81,6 +81,7 @@ export function buildSite(content) {
                 <span class="pc-cat">${esc(p.category)}</span>
                 <h3 class="pc-title">${esc(p.title)}</h3>
                 <p class="pc-oneliner">${esc(p.oneLiner)}</p>
+                ${p.repo ? `<p class="pc-repo"><a href="${esc(p.repo)}" target="_blank" rel="noopener" data-cursor="hover" data-cursor-label="code">${esc(p.repo.replace(/^https?:\/\//, ''))}</a></p>` : ''}
               </header>
               <div class="pc-cols">
                 <div><p class="pc-label">The question</p><p class="pc-text">${esc(p.problem)}</p></div>

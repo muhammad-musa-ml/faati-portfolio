@@ -11,11 +11,14 @@ const r = content.resume
 const s = r.sections
 const sheet = document.getElementById('resume-sheet')
 const linkedin = content.contact.links.find((l) => l.label === 'LinkedIn')
+const github = content.contact.links.find((l) => l.label === 'GitHub')
 const phone = content.contact.links.find((l) => l.url.startsWith('tel:'))
+const shortUrl = (u) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')
 const contactParts = [
   esc(content.contact.email),
   phone ? esc(phone.label) : '',
-  linkedin ? `<a href="${esc(linkedin.url)}">${esc(linkedin.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>` : ''
+  linkedin ? `<a href="${esc(linkedin.url)}">${esc(shortUrl(linkedin.url))}</a>` : '',
+  github ? `<a href="${esc(github.url)}">${esc(shortUrl(github.url))}</a>` : ''
 ].filter(Boolean)
 
 sheet.innerHTML = `
@@ -43,6 +46,7 @@ sheet.innerHTML = `
   ${s.projects.map((p) => `
   <div class="rs-item">
     <div class="rs-row"><span class="rs-role">${esc(p.name)}</span></div>
+    ${p.repos ? `<p class="rs-links">${p.repos.map((u) => `<a href="${esc(u)}">${esc(shortUrl(u))}</a>`).join(' · ')}</p>` : ''}
     <ul class="rs-bullets">${p.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>
   </div>`).join('')}
 

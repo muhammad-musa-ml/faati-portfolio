@@ -18,7 +18,7 @@ Every project card states only what the project's own README and reports show, i
 
 The email, the LinkedIn address and the phone number are in `site-content.json` (`contact`), in `index.html` (the no-script message) and in the chat files (`src/chat/faq.js`, `src/chat/persona.js`, `src/chat/chat.js`) and `src/ui/cmdk.js` (the copy-email command). Change all of them together.
 
-No GitHub account and no personal website are linked yet. When project links exist, they are added to the project cards and the contact section next to the links that are already there, and nothing existing is removed.
+The GitHub account is `github.com/fatimamohsin04`. It is in `contact.links`; each of the ten newer projects has a `repo` field that the project card links to, and the grouped résumé projects have `repos`. The same addresses are in `knowledge.md` and `faq.json`. The capstone, Serenity Now and CodeKids have no repository and carry no link. No personal website is linked yet; when one exists, add it to `contact.links`, `knowledge.md` and `faq.json` next to the links that are already there, and remove nothing.
 
 ## The photo
 

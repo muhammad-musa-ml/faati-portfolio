@@ -39,6 +39,7 @@
 .rs-row { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
 .rs-role { font-weight: 640; font-size: 0.98rem; }
 .rs-org { color: #55506b; }
+.rs-links { font-size: 0.82rem; color: #55506b; margin: 0.1rem 0 0; }
 .rs-dates { font-family: 'Spline Sans Mono', monospace; font-size: 0.72rem; color: #8a8497; white-space: nowrap; }
 .rs-bullets { margin: 0.3rem 0 0; padding-left: 1.1rem; }
 .rs-bullets li { font-size: 0.9rem; margin-bottom: 0.2rem; }

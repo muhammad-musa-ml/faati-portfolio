@@ -68,6 +68,7 @@
     },
     {
       "slug": "design-system-kit",
+      "repo": "https://github.com/fatimamohsin04/design-system-kit",
       "title": "Design System Kit",
       "category": "Design system · accessibility",
       "oneLiner": "A small design system in plain HTML, CSS and JavaScript, with a documentation site that has English and Arabic modes.",
@@ -82,6 +83,7 @@
     },
     {
       "slug": "clinic-booking",
+      "repo": "https://github.com/fatimamohsin04/clinic-booking",
       "title": "Clinic Booking",
       "category": "Interface design · English and Arabic",
       "oneLiner": "A bilingual appointment flow with a review step, unavailable slots and a confirmation screen.",
@@ -96,6 +98,7 @@
     },
     {
       "slug": "returns-desk",
+      "repo": "https://github.com/fatimamohsin04/returns-desk",
       "title": "Returns Desk",
       "category": "Interface design · English and Arabic",
       "oneLiner": "A bilingual staff interface for reviewing return requests and recording a local decision.",
@@ -111,6 +114,7 @@
     },
     {
       "slug": "bilingual-dashboard",
+      "repo": "https://github.com/fatimamohsin04/bilingual-dashboard",
       "title": "Bilingual Tourism Dashboard",
       "category": "Data visualization · English and Arabic",
       "oneLiner": "Official Saudi tourism statistics as an English and Arabic dashboard, with SVG charts and a table behind every chart.",
@@ -125,6 +129,7 @@
     },
     {
       "slug": "saudi-tourism-analysis",
+      "repo": "https://github.com/fatimamohsin04/saudi-tourism-analysis",
       "title": "Saudi Tourism Establishments",
       "category": "SQL, Python and Excel",
       "oneLiner": "National tourism figures from the General Authority for Statistics, checked against the published source.",
@@ -139,6 +144,7 @@
     },
     {
       "slug": "retail-returns-analysis",
+      "repo": "https://github.com/fatimamohsin04/retail-returns-analysis",
       "title": "Retail Sales & Returns",
       "category": "SQL, Python and Excel",
       "oneLiner": "Synthetic retail orders and refunds, cleaned, reconciled and reported in SQL, Python and Excel.",
@@ -154,6 +160,7 @@
     },
     {
       "slug": "funnel-ab-test",
+      "repo": "https://github.com/fatimamohsin04/funnel-ab-test",
       "title": "Checkout Funnel A/B Test",
       "category": "Experiment analysis · Python and SQL",
       "oneLiner": "A simulated checkout experiment with a funnel, a sample ratio check, a guardrail metric and a decision memo.",
@@ -168,6 +175,7 @@
     },
     {
       "slug": "metric-layer",
+      "repo": "https://github.com/fatimamohsin04/metric-layer",
       "title": "SQL Metric Layer",
       "category": "Metric definitions · SQL",
       "oneLiner": "Eleven KPIs as SQLite views over the synthetic retail, service and supplier data, with a written dictionary.",
@@ -181,6 +189,7 @@
     },
     {
       "slug": "service-operations",
+      "repo": "https://github.com/fatimamohsin04/service-operations",
       "title": "Service Request SLA Analysis",
       "category": "SQL and pandas",
       "oneLiner": "A service-level analysis of generated tickets that counts overdue open requests.",
@@ -195,6 +204,7 @@
     },
     {
       "slug": "supplier-delivery",
+      "repo": "https://github.com/fatimamohsin04/supplier-delivery",
       "title": "Supplier Delivery OTIF",
       "category": "SQL and Python",
       "oneLiner": "On-time-in-full delivery scored for each order from partial receipts.",
@@ -255,10 +265,11 @@
   },
   "contact": {
     "headline": "Let's talk",
-    "body": "I am looking for entry-level UI/UX design and data analyst roles. Email me, call me or message me on LinkedIn.",
+    "body": "I am looking for entry-level UI/UX design and data analyst roles. Email me, call me or message me on LinkedIn, and the code for my newer projects is on GitHub.",
     "email": "famkhan4@gmail.com",
     "links": [
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/fatima-mohsin-khan-9b1167272/" },
+      { "label": "GitHub", "url": "https://github.com/fatimamohsin04" },
       { "label": "+966 58 023 1238", "url": "tel:+966580231238" }
     ],
     "closing": "Thanks for scrolling this far. Say hello."
@@ -309,12 +320,12 @@
       "projects": [
         { "name": "Dus Pattay & Khoj, senior capstone", "bullets": ["Designed a screening tool for early ADHD identification in children in Pakistan, with a parent-facing and a clinician-facing application, and led the Figma design from user flows to a reusable component library and interactive prototypes"] },
         { "name": "Serenity Now", "bullets": ["Led the UI/UX design of a calming interface for university students in Figma, guided by interviews, surveys and usability testing"] },
-        { "name": "Design System Kit", "bullets": ["Built a design system in HTML, CSS and JavaScript with 71 design tokens and a documentation site with English and Arabic modes, and audited 107 color pairs against WCAG 2.2 AA"] },
-        { "name": "Clinic Booking and Returns Desk", "bullets": ["Prototyped two bilingual interfaces with right-to-left Arabic layouts and evaluated both against Nielsen's ten usability heuristics"] },
-        { "name": "Bilingual Tourism Dashboard", "bullets": ["Implemented an English and Arabic dashboard of official Saudi tourism statistics with five SVG charts and a table behind each chart"] },
-        { "name": "Saudi Tourism Establishments, Retail Sales & Returns", "bullets": ["Analyzed official tourism data and synthetic retail data with SQL, Python and Excel, and wrote Power Query import steps and DAX measures for Power BI"] },
-        { "name": "Checkout Funnel A/B Test, SQL Metric Layer", "bullets": ["Estimated a +4.00 point lift with a two-proportion z-test on simulated data, and designed a SQL metric layer for 11 KPIs with 144 data checks"] },
-        { "name": "Service Request SLA Analysis, Supplier Delivery OTIF", "bullets": ["Measured an SLA breach rate of 50.68% on generated tickets and scored 509 generated supplier orders for on-time-in-full delivery"] },
+        { "name": "Design System Kit", "repos": ["https://github.com/fatimamohsin04/design-system-kit"], "bullets": ["Built a design system in HTML, CSS and JavaScript with 71 design tokens and a documentation site with English and Arabic modes, and audited 107 color pairs against WCAG 2.2 AA"] },
+        { "name": "Clinic Booking and Returns Desk", "repos": ["https://github.com/fatimamohsin04/clinic-booking", "https://github.com/fatimamohsin04/returns-desk"], "bullets": ["Prototyped two bilingual interfaces with right-to-left Arabic layouts and evaluated both against Nielsen's ten usability heuristics"] },
+        { "name": "Bilingual Tourism Dashboard", "repos": ["https://github.com/fatimamohsin04/bilingual-dashboard"], "bullets": ["Implemented an English and Arabic dashboard of official Saudi tourism statistics with five SVG charts and a table behind each chart"] },
+        { "name": "Saudi Tourism Establishments, Retail Sales & Returns", "repos": ["https://github.com/fatimamohsin04/saudi-tourism-analysis", "https://github.com/fatimamohsin04/retail-returns-analysis"], "bullets": ["Analyzed official tourism data and synthetic retail data with SQL, Python and Excel, and wrote Power Query import steps and DAX measures for Power BI"] },
+        { "name": "Checkout Funnel A/B Test, SQL Metric Layer", "repos": ["https://github.com/fatimamohsin04/funnel-ab-test", "https://github.com/fatimamohsin04/metric-layer"], "bullets": ["Estimated a +4.00 point lift with a two-proportion z-test on simulated data, and designed a SQL metric layer for 11 KPIs with 144 data checks"] },
+        { "name": "Service Request SLA Analysis, Supplier Delivery OTIF", "repos": ["https://github.com/fatimamohsin04/service-operations", "https://github.com/fatimamohsin04/supplier-delivery"], "bullets": ["Measured an SLA breach rate of 50.68% on generated tickets and scored 509 generated supplier orders for on-time-in-full delivery"] },
         { "name": "CodeKids Learning Management System", "bullets": ["Developed an interactive learning management system on the MERN stack with a dashboard, messaging and a gamification system"] }
       ],
       "skills": {

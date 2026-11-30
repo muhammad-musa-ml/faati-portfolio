@@ -26,7 +26,7 @@ I have not held an internship or a paid job yet. My experience is two student so
 
 ## Projects
 
-Three projects are from my degree and ten are projects I built after graduating. None of them is linked on this site yet.
+Three projects are from my degree and ten are projects I built after graduating. The ten newer projects each have a public GitHub repository, linked on the project card. The three degree projects have no repository.
 
 **Dus Pattay & Khoj** (senior capstone, September 2025 to May 2026, Figma). A screening tool for early ADHD identification in children in Pakistan, with a parent-facing and a clinician-facing application. I ran expert interviews, school visits and clinical observations with psychologists, psychiatrists, teachers and school administrators. I led the Figma design from user flows to a reusable component library, high-fidelity interfaces and interactive prototypes made with Smart Animate and modal overlays. I added visual and audio interactions for users with potential reading difficulties and refined the prototypes after expert feedback.
 
@@ -53,6 +53,8 @@ Three projects are from my degree and ten are projects I built after graduating.
 **Service Request SLA Analysis** (Python, SQL, pandas). Synthetic service tickets. The SLA denominator in SQL lets a ticket in only once its deadline has passed. The breach rate is 50.68%, against 42.08% when only resolved tickets are counted, because 210 overdue open tickets drop out of a resolved-only report.
 
 **Supplier Delivery OTIF** (Python, SQL). Synthetic supplier orders. SQL running totals of partial receipts find when each order line was filled, so one late or short line fails the whole order. Of 509 eligible orders, 6,262 units were still outstanding at the observation cutoff. The low on-time-in-full rate is a setting of the generator, not a finding about real suppliers.
+
+**Where the code is.** The ten newer projects are public repositories under https://github.com/fatimamohsin04. Each address is that name followed by the repository name: Design System Kit (design-system-kit), Clinic Booking (clinic-booking), Returns Desk (returns-desk), Bilingual Tourism Dashboard (bilingual-dashboard), Saudi Tourism Establishments (saudi-tourism-analysis), Retail Sales & Returns (retail-returns-analysis), Checkout Funnel A/B Test (funnel-ab-test), SQL Metric Layer (metric-layer), Service Request SLA Analysis (service-operations) and Supplier Delivery OTIF (supplier-delivery). The capstone, Serenity Now and CodeKids have no repository.
 
 ## Skills Matrix
 
@@ -87,7 +89,8 @@ Every project README says which data is real and which I generated. Charts mark 
 - Email: famkhan4@gmail.com
 - LinkedIn: https://www.linkedin.com/in/fatima-mohsin-khan-9b1167272/
 - Phone: +966 58 023 1238
-- No GitHub account or personal website is linked yet.
+- GitHub: https://github.com/fatimamohsin04
+- No personal website is linked yet.
 
 ## Things I have NOT done (honesty anchors)
 
@@ -100,7 +103,8 @@ Every project README says which data is real and which I generated. Charts mark 
 - No Tableau.
 - The Excel workbooks were generated and inspected as saved files, not operated in Microsoft Excel.
 - No native Figma file for my newer projects. The capstone and Serenity Now prototypes were made in Figma, and no Figma file is published on this site.
-- No GitHub or website link yet.
+- No personal website of my own yet.
+- No repository for the capstone, Serenity Now or CodeKids.
 
 ## Topics outside these notes
 
