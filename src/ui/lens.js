@@ -9,7 +9,6 @@ const REGISTRY = [
   { key: 'timeline', name: 'Serial-position effect', note: 'The story is chronological and ends on graduation and the ten projects built after it. Endings are remembered best.' },
   { key: 'project-stack', name: 'Chunking (Miller\'s law)', note: 'Thirteen projects, but only one card of information on screen at a time. Working memory holds about four chunks comfortably, and each card is kept near that.' },
   { key: 'demos', name: 'Testing effect', note: 'You just *experienced* three principles instead of reading them. Doing beats telling for retention — that\'s the point of this whole section.' },
-  { key: 'honest-note', name: 'Pratfall effect', note: 'Admitting uneven depth makes the rest of the claims more believable, not less. Small confessed flaws raise credibility.' },
   { key: 'portrait', name: 'Honest placeholders', note: 'No fake stock face. An empty frame labeled honestly beats a pretend photo — trust compounds in small moments.' },
   { key: 'ai-invite', name: 'Commitment gradient', note: 'Emailing a stranger is a big step; asking an AI a question is a tiny one. Low-friction first steps get taken.' },
   { key: 'peak-end', name: 'Peak–end rule', note: 'The voyage ends at dawn — the warmest palette on the site — right where the ask lives. You leave on the emotional peak.' },

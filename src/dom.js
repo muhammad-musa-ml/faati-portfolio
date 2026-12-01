@@ -143,7 +143,7 @@ export function buildSite(content) {
             <div class="sg-items">${g.items.map((s) => `<span>${esc(s)}</span>`).join('')}</div>
           </div>`).join('')}
         </div>
-        <p class="skills-note" data-reveal data-lens="honest-note">“${esc(c.skills.note)}”</p>
+        <p class="skills-note" data-reveal>“${esc(c.skills.note)}”</p>
       </div>
     </div>
   </section>
@@ -198,7 +198,7 @@ export function buildSite(content) {
         </div>
         <div class="ai-invite" data-reveal data-lens="ai-invite">
           <h3>Short on time? Interview my AI twin.</h3>
-          <p>It answers from my notes about my projects and my tools, and it says plainly what I have <em>not</em> done.</p>
+          <p>It answers from my notes about my projects and my tools.</p>
           <button type="button" class="ai-pill" data-open-chat data-cursor="hover"><span class="ai-star" aria-hidden="true">✦</span> Start the interview</button>
         </div>
         <p class="contact-closing" data-reveal>${esc(c.contact.closing)}</p>

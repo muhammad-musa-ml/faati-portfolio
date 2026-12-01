@@ -9,7 +9,7 @@ The portfolio site of Fatima Mohsin Khan, UI/UX designer and data analyst: a scr
 - **The sky:** about 16,000 GPU particles in one draw call that morph through seven formations as you scroll, written in GLSL with no models or textures.
 - **Seven chapters:** hero, education timeline, project cards, three experiments (Hick's law, Fitts's law, the Von Restorff effect) that measure your own behavior in the browser, skills, a few personal facts and contact.
 - **The design lens:** a toggle that marks the site's own design decisions with the psychology behind them.
-- **An AI twin:** a chat that answers from [`public/persona/knowledge.md`](./public/persona/knowledge.md). It states what is not in the notes before it answers anything else, and the notes include a list of things the project work did not do.
+- **An AI twin:** a chat that answers from [`public/persona/knowledge.md`](./public/persona/knowledge.md). It answers only from the notes and passes anything outside them to the human Fatima.
 - **Also:** a command palette (`Ctrl/⌘ K`), a printable résumé page, reduced-motion and no-WebGL fallbacks and full keyboard navigation.
 
 ## Stack

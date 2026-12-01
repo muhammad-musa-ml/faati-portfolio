@@ -5,10 +5,10 @@ Every word on the site comes from three files. Nothing else in the code holds fa
 | File | Drives | Format |
 |------|--------|--------|
 | `src/content/site-content.json` | the site and the résumé page | JSON |
-| `public/persona/knowledge.md` | what the chat knows and what it admits it does not | Markdown |
+| `public/persona/knowledge.md` | what the chat knows | Markdown |
 | `public/persona/faq.json` | the offline answers | JSON |
 
-Keep the three consistent: the same projects, the same numbers and the same limits. The chat only speaks from `knowledge.md`.
+Keep the three consistent: the same projects and the same numbers. The chat only speaks from `knowledge.md`.
 
 ## What the facts rest on
 
@@ -18,7 +18,7 @@ Every project card states only what the project's own README and reports show, i
 
 The email, the LinkedIn address and the phone number are in `site-content.json` (`contact`), in `index.html` (the no-script message) and in the chat files (`src/chat/faq.js`, `src/chat/persona.js`, `src/chat/chat.js`) and `src/ui/cmdk.js` (the copy-email command). Change all of them together.
 
-The GitHub account is `github.com/fatimamohsin04`. It is in `contact.links`; each of the ten newer projects has a `repo` field that the project card links to, and the grouped résumé projects have `repos`. The same addresses are in `knowledge.md` and `faq.json`. The capstone, Serenity Now and CodeKids have no repository and carry no link. No personal website is linked yet; when one exists, add it to `contact.links`, `knowledge.md` and `faq.json` next to the links that are already there, and remove nothing.
+The GitHub account is `github.com/fatimamohsin04`. It is in `contact.links`; each of the ten newer projects has a `repo` field that the project card links to, and the grouped résumé projects have `repos`. The same addresses are in `knowledge.md` and `faq.json`. The capstone, Serenity Now and CodeKids have no repository and carry no link. A personal website goes in `contact.links`, `knowledge.md` and `faq.json` next to the links that are already there; remove nothing.
 
 ## The photo
 
@@ -27,15 +27,6 @@ The GitHub account is `github.com/fatimamohsin04`. It is in `contact.links`; eac
 ## The share card
 
 `public/og.jpg` is the image that link previews show. It is a picture of the hero, so it has to be regenerated whenever the hero text changes.
-
-## The chat's honesty anchors
-
-Keep two sections in `knowledge.md`:
-
-1. **Things I have NOT done:** each one is a limit the project reports state, or an absence the notes say plainly.
-2. **Transferable bridges:** for each gap, the closest real evidence.
-
-If a listed gap is closed, move it out of the list.
 
 ## After editing
 

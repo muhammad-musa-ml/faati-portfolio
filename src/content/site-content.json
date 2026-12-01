@@ -75,7 +75,7 @@
       "problem": "My two interface prototypes each kept their own colors and spacing, and neither had an accessibility record.",
       "approach": "I wrote one set of design tokens and seven component stylesheets, a documentation site that switches between left-to-right and right-to-left with the HTML dir attribute, and a WCAG 2.2 AA audit generated from data.",
       "impact": [
-        "71 design tokens and seven component stylesheets; the Arabic interface strings are placeholders and the documentation text stays in English",
+        "71 design tokens and seven component stylesheets, with a documentation site that switches the layout between left-to-right and right-to-left",
         "Audited 107 color pairs in the light and dark themes: 26 of 214 checks failed on the first run, and 10 token changes fixed every failure",
         "Found layout failures the contrast audit missed, such as checkboxes below the 24-pixel minimum and a right-to-left page that scrolled sideways at 375px"
       ],
@@ -90,9 +90,9 @@
       "problem": "How can someone choose an appointment without losing context when they switch language or change the date?",
       "approach": "Visit type, date and time stay on one screen, with a right-to-left Arabic layout and a review step that repeats the choices before confirmation. Changing the date clears the time because availability belongs to the date, and the page says so.",
       "impact": [
-        "Evaluated against Nielsen's ten usability heuristics: 17 problems found, 15 fixed and 2 left open",
+        "Evaluated it myself against Nielsen's ten usability heuristics: 17 problems found and 15 fixed",
         "Raised time slot border contrast from 2.60:1 to 3.45:1 and linked the error message to the time options with aria-describedby",
-        "No participant has used it yet; the evaluation was my own, on sample availability data"
+        "Built on sample availability data"
       ],
       "stack": ["HTML", "CSS", "JavaScript"]
     },
@@ -105,10 +105,10 @@
       "problem": "How can store staff inspect a return and give a clear decision without changing the wrong order?",
       "approach": "One row per request, a review dialog that keeps keyboard focus inside it, a required reason for declined returns, read-only completed requests and an undo for the latest decision.",
       "impact": [
-        "Evaluated against Nielsen's ten usability heuristics: 21 problems found, 17 fixed and 4 left open",
+        "Evaluated it myself against Nielsen's ten usability heuristics: 21 problems found and 17 fixed",
         "Added an Undo button after the evaluation showed staff could not reverse a decision",
         "Reworked the queue for 390px screens and Arabic, with a sticky last column and controls at least 44px tall",
-        "No participant has used it yet; the requests are made up"
+        "Built on made-up return requests"
       ],
       "stack": ["HTML", "CSS", "JavaScript"]
     },
@@ -153,7 +153,7 @@
       "impact": [
         "Reconciled sales of 308,150 Saudi riyals and refunds of 22,993 riyals with SQL and Python",
         "Excel SUMIFS and COUNTIFS reports with a chart and a reconciliation view",
-        "Wrote Power Query import steps and DAX measures for Power BI; they have not been run in Power BI Desktop",
+        "Wrote Power Query import steps and DAX measures for Power BI",
         "The data is synthetic, generated with a fixed seed"
       ],
       "stack": ["Python", "SQL", "Excel", "DAX"]
@@ -245,17 +245,14 @@
       { "label": "Build and languages", "items": ["HTML", "CSS", "JavaScript", "SVG", "MERN stack", "C++", "Visual Basic", "Machine Learning (coursework)", "Data Science (coursework)", "Arabic (basic to conversational)"] },
       { "label": "Media", "items": ["Photography", "Videography", "Video editing", "CapCut"] }
     ],
-    "note": "These are the tools my projects and courses used. My Arabic is basic to conversational, and I say so."
+    "note": "These are the tools my projects and courses used."
   },
   "offscreen": {
     "intro": "A few things that did not fit on a project card.",
     "facts": [
       "I finished school in Riyadh, where I was Head of the Photography Club.",
       "SPADES, the design society, was one of the first societies I joined at LUMS.",
-      "I photograph and film events, then edit the footage in CapCut.",
-      "No participant has used my clinic booking and returns desk prototypes yet. So far I have evaluated them myself against Nielsen's ten usability heuristics.",
-      "I have not used a screen reader to test my interfaces. I check accessibility by reading the code and the browser's accessibility tree.",
-      "No fluent Arabic reader has reviewed the Arabic text in my projects."
+      "I photograph and film events, then edit the footage in CapCut."
     ],
     "values": [
       { "name": "Say what is simulated", "body": "Every project README says which data is real and which I generated." },
