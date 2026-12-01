@@ -79,7 +79,7 @@ Every project README says which data is real and which I generated. Charts mark 
 ## Contact
 
 - Email: famkhan4@gmail.com
-- LinkedIn: https://www.linkedin.com/in/fatima-mohsin-khan-9b1167272/
+- LinkedIn: https://www.linkedin.com/in/fmk4/
 - Phone: +966 58 023 1238
 - GitHub: https://github.com/fatimamohsin04
 ## Anything else
