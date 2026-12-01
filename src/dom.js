@@ -159,10 +159,6 @@ export function buildSite(content) {
       <div class="chapter-body">
         <h2 id="h-offscreen" data-reveal>Off<em>screen</em></h2>
         <div class="off-grid">
-          <div class="portrait-frame" data-reveal data-lens="portrait">
-            <span class="pf-mark" aria-hidden="true">f.</span>
-            <span class="pf-note">photo · coming soon</span>
-          </div>
           <div>
             <p class="off-intro" data-reveal>${esc(c.offscreen.intro)}</p>
             <ol class="fact-list">

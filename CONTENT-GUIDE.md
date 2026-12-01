@@ -22,7 +22,7 @@ The GitHub account is `github.com/fatimamohsin04`. It is in `contact.links`; eac
 
 ## The photo
 
-`#offscreen` has a styled empty portrait frame labeled "photo · coming soon". To add a photo, put `public/portrait.jpg` in place and in `src/dom.js` replace the `.portrait-frame` inner spans with an `<img src="${import.meta.env.BASE_URL}portrait.jpg" alt="…" style="width:100%;height:100%;object-fit:cover">`. The project cards show decorative gradient panels, not screenshots.
+`#offscreen` shows text only. To add a photo, put `public/portrait.jpg` in place, add a `<div class="portrait-frame">` with an `<img src="${import.meta.env.BASE_URL}portrait.jpg" alt="…" style="width:100%;height:100%;object-fit:cover">` as the first child of `.off-grid` in `src/dom.js`, give `.portrait-frame` an aspect ratio and rounded corners in `src/styles/sections.css`, and set `.off-grid` back to two columns. The project cards show decorative gradient panels, not screenshots.
 
 ## The share card
 
